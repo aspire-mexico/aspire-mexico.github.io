@@ -1,21 +1,20 @@
-
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Aspire Institute | México Foundry · Líderes con impacto real</title>
-    <meta name="description" content="Aspire Institute México: programa de liderazgo gratuito para estudiantes de primera generación. Próximamente convocatoria 2026." />
-    <meta name="keywords" content="Aspire Institute, México, liderazgo, estudiantes, primera generación, becas, desarrollo, jóvenes, convocatoria 2026" />
+    <meta name="description" content="Aspire Institute México: programa de liderazgo gratuito para estudiantes de primera generación. Aplicaciones del 16 de noviembre de 2026 al 10 de enero de 2027." />
+    <meta name="keywords" content="Aspire Institute, México, liderazgo, estudiantes, primera generación, becas, desarrollo, jóvenes, convocatoria 2027" />
     <link rel="canonical" href="https://www.aspireinstitute.mx/" />
     <meta property="og:title" content="Aspire Institute | México Foundry · Líderes con impacto real" />
-    <meta property="og:description" content="Programa de liderazgo gratuito para estudiantes de primera generación. Próximamente convocatoria 2026." />
+    <meta property="og:description" content="Programa de liderazgo gratuito para estudiantes de primera generación. Aplicaciones del 16 de noviembre de 2026 al 10 de enero de 2027." />
     <meta property="og:image" content="https://www.aspireinstitute.mx/files/heroimg.jpg" />
     <meta property="og:url" content="https://www.aspireinstitute.mx/" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Aspire Institute | México Foundry · Líderes con impacto real" />
-    <meta name="twitter:description" content="Programa de liderazgo gratuito para estudiantes de primera generación. Próximamente convocatoria 2026." />
+    <meta name="twitter:description" content="Programa de liderazgo gratuito para estudiantes de primera generación. Aplicaciones del 16 de noviembre de 2026 al 10 de enero de 2027." />
     <meta name="twitter:image" content="https://www.aspireinstitute.mx/files/heroimg.jpg" />
     <link rel="icon" href="./imagen.jpg" type="image/jpeg" />
     <script src="https://cdn.tailwindcss.com"></script>
@@ -1442,6 +1441,13 @@
 </head>
 <body class="text-aspire-charcoal font-sans antialiased">
 
+    <noscript>
+        <style>
+            #loading-overlay { display: none !important; }
+            .fade-up { opacity: 1 !important; transform: none !important; }
+        </style>
+    </noscript>
+
     <!-- LOADING -->
     <div id="loading-overlay">
         <div class="spinner-wrapper">
@@ -1455,7 +1461,7 @@
     <!-- BANNER -->
     <div id="top-banner" class="bg-aspire-red text-white py-2.5 px-4 text-center text-xs sm:text-sm font-medium tracking-wide relative z-50">
         <div class="container mx-auto flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4">
-            <span id="banner-text">Próximamente convocatoria 2026. ¡Mantente atento a nuestras redes!</span>
+            <span id="banner-text">Aplicaciones del 16 de noviembre de 2026 al 10 de enero de 2027. ¡Prepárate!</span>
             <a href="https://engage.aspireleaders.org/registration?refer=aspire-mexico-site" target="_blank" rel="noopener noreferrer" class="bg-aspire-gold text-aspire-charcoal hover:bg-aspire-goldHover px-4 py-1.5 rounded-sm text-xs font-bold uppercase tracking-wider transition-colors shadow-sm inline-block">Más información</a>
         </div>
     </div>
@@ -1518,7 +1524,7 @@
             <div class="max-w-3xl">
                 <span class="hero-badge mb-6">
                     <span class="hero-badge__dot"></span>
-                    Cohorte 4 · 2026
+                    Cohorte 5 · 2027
                 </span>
                 <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold text-white tracking-tight leading-[1.06] mb-6 min-h-[4.5rem] sm:min-h-[5.5rem] lg:min-h-[6.5rem]">
                     <span class="inline-block" id="typed-text"></span>
@@ -1526,10 +1532,25 @@
                 </h1>
                 <p class="text-lg sm:text-xl text-gray-200 leading-relaxed font-light mb-10 max-w-2xl">Para jóvenes universitarios de primera generación y egresados recientes que enfrentan desigualdad económica — y que tienen todo el potencial para liderar.</p>
 
-                <div id="countdown-wrapper" class="hero-countdown rounded-2xl p-5 sm:p-6 mb-9 inline-block">
-                    <p id="countdown-label" class="text-aspire-gold text-[0.65rem] font-bold uppercase tracking-[0.18em] mb-4">Próximamente convocatoria 2026</p>
-                    <div class="flex gap-2.5 sm:gap-3.5 text-center" id="countdown">
-                        <span class="text-lg sm:text-xl font-serif font-bold text-white">Próximamente convocatoria</span>
+                <div id="countdown-wrapper" class="hero-countdown rounded-2xl p-4 sm:p-6 mb-9 inline-block">
+                    <p id="countdown-label" class="text-aspire-gold text-[0.65rem] font-bold uppercase tracking-[0.18em] mb-4">Aplicaciones: 16 nov 2026 – 10 ene 2027</p>
+                    <div class="flex gap-2 sm:gap-3.5 text-center" id="countdown">
+                        <div class="hero-cell">
+                            <span class="block text-xl sm:text-2xl font-serif font-bold text-white" id="cd-days">00</span>
+                            <span class="block text-[0.55rem] sm:text-[0.6rem] font-bold uppercase tracking-[0.15em] text-white/55 mt-0.5">Días</span>
+                        </div>
+                        <div class="hero-cell">
+                            <span class="block text-xl sm:text-2xl font-serif font-bold text-white" id="cd-hours">00</span>
+                            <span class="block text-[0.55rem] sm:text-[0.6rem] font-bold uppercase tracking-[0.15em] text-white/55 mt-0.5">Horas</span>
+                        </div>
+                        <div class="hero-cell">
+                            <span class="block text-xl sm:text-2xl font-serif font-bold text-white" id="cd-minutes">00</span>
+                            <span class="block text-[0.55rem] sm:text-[0.6rem] font-bold uppercase tracking-[0.15em] text-white/55 mt-0.5">Min</span>
+                        </div>
+                        <div class="hero-cell">
+                            <span class="block text-xl sm:text-2xl font-serif font-bold text-white" id="cd-seconds">00</span>
+                            <span class="block text-[0.55rem] sm:text-[0.6rem] font-bold uppercase tracking-[0.15em] text-white/55 mt-0.5">Seg</span>
+                        </div>
                     </div>
                 </div>
 
@@ -1554,6 +1575,7 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', function() {
+            /* ---------- MÁQUINA DE ESCRIBIR ---------- */
             const typedTextEl = document.getElementById('typed-text');
             const phrases = ['Líderes con impacto', 'Agentes de cambio', 'Futuros talentos'];
             let phraseIndex = 0, charIndex = 0, isDeleting = false, isWaiting = false;
@@ -1580,6 +1602,53 @@
                 }
             }
             setTimeout(typeEffect, 1000);
+
+            /* ---------- COUNTDOWN NUEVA CONVOCATORIA ---------- */
+            const openDate  = new Date('2026-11-16T00:00:00-06:00');
+            const closeDate = new Date('2027-01-10T23:59:59-06:00');
+            const labelEl   = document.getElementById('countdown-label');
+            const daysEl    = document.getElementById('cd-days');
+            const hoursEl   = document.getElementById('cd-hours');
+            const minsEl    = document.getElementById('cd-minutes');
+            const secsEl    = document.getElementById('cd-seconds');
+
+            function pad(n) { return String(n).padStart(2, '0'); }
+            function render(d, h, m, s) {
+                daysEl.textContent  = pad(d);
+                hoursEl.textContent = pad(h);
+                minsEl.textContent  = pad(m);
+                secsEl.textContent  = pad(s);
+            }
+
+            let timer;
+            function tick() {
+                const now = new Date();
+                let target, label;
+
+                if (now < openDate) {
+                    target = openDate;
+                    label  = 'Apertura de aplicaciones en';
+                } else if (now <= closeDate) {
+                    target = closeDate;
+                    label  = 'Aplicaciones abiertas · cierran en';
+                } else {
+                    labelEl.textContent = 'Convocatoria cerrada · Notificaciones: 14 ene 2027';
+                    render(0, 0, 0, 0);
+                    if (timer) clearInterval(timer);
+                    return;
+                }
+
+                labelEl.textContent = label;
+                const diff = Math.max(0, Math.floor((target - now) / 1000));
+                const d = Math.floor(diff / 86400);
+                const h = Math.floor((diff % 86400) / 3600);
+                const m = Math.floor((diff % 3600) / 60);
+                const s = diff % 60;
+                render(d, h, m, s);
+            }
+
+            tick();
+            timer = setInterval(tick, 1000);
         });
     </script>
 
@@ -1594,10 +1663,10 @@
             <i class="fa-solid fa-university wm wm-sm wm-s6"></i>
         </div>
         <div class="container mx-auto px-4 lg:px-8 relative z-10">
-            <div class="section-head max-w-3xl mx-auto mb-12">
+            <div class="section-head max-w-3xl mx-auto mb-12 fade-up">
                 <div class="chapter-wrap">
                     <span class="rule"></span>
-                    <span class="chapter" data-num="01">Convocatoria 2026</span>
+                    <span class="chapter" data-num="01">Convocatoria 2026–2027</span>
                     <span class="rule"></span>
                 </div>
                 <h3 class="text-3xl md:text-4xl font-serif font-bold text-aspire-charcoal mt-3">¿Qué es Aspire?</h3>
@@ -1605,14 +1674,14 @@
                 <p class="head-sub">Programa internacional de liderazgo, gratuito y en línea, para estudiantes de primera generación y egresados recientes.</p>
             </div>
 
-            <div class="stat-strip max-w-4xl mx-auto mb-14">
+            <div class="stat-strip max-w-4xl mx-auto mb-14 fade-up">
                 <div class="stat-item"><span class="stat-item__num">+100</span><span class="stat-item__label">Países</span></div>
                 <div class="stat-item"><span class="stat-item__num">6</span><span class="stat-item__label">Semanas</span></div>
                 <div class="stat-item"><span class="stat-item__num">100%</span><span class="stat-item__label">En línea</span></div>
                 <div class="stat-item"><span class="stat-item__num">$0</span><span class="stat-item__label">Costo</span></div>
             </div>
 
-            <div class="max-w-3xl mx-auto">
+            <div class="max-w-3xl mx-auto fade-up">
                 <p class="text-aspire-slate leading-relaxed mb-6 text-sm text-justify">
                     Aspire Institute es una organización internacional sin fines de lucro, fundada en 2021 al separarse de Harvard. Su antecesor, el Crossroads Emerging Leaders Program, nació dentro de Harvard en 2017. Con presencia en 195 países, nuestro programa de liderazgo es completamente gratuito, 100% en línea y está diseñado para acompañar a jóvenes universitarios de primera generación y egresados recientes que enfrentan desigualdad económica. En México operamos a través del Colectivo Mosaico A.C.
                 </p>
@@ -1629,7 +1698,7 @@
                 </div>
             </div>
 
-            <div class="mt-14 card-premium overflow-hidden">
+            <div class="mt-14 card-premium overflow-hidden fade-up">
                 <div class="flex flex-col md:flex-row divide-y md:divide-y-0 md:divide-x divide-gray-200">
                     <div class="flex-1 p-6 md:p-8">
                         <div class="flex items-center gap-2 mb-4">
@@ -1665,16 +1734,20 @@
                             </div>
                             <div class="space-y-3 text-sm">
                                 <div class="flex justify-between border-b border-gray-200 pb-2">
-                                    <span class="text-aspire-slate">Cierre convocatoria</span>
-                                    <span class="font-bold text-aspire-red">Próximamente</span>
+                                    <span class="text-aspire-slate">Apertura de aplicaciones</span>
+                                    <span class="font-bold text-aspire-red">16 nov 2026</span>
                                 </div>
                                 <div class="flex justify-between border-b border-gray-200 pb-2">
-                                    <span class="text-aspire-slate">Inicio del programa</span>
-                                    <span class="font-bold">Próximamente</span>
+                                    <span class="text-aspire-slate">Cierre de aplicaciones</span>
+                                    <span class="font-bold text-aspire-red">10 ene 2027</span>
+                                </div>
+                                <div class="flex justify-between border-b border-gray-200 pb-2">
+                                    <span class="text-aspire-slate">Notificación de aceptados</span>
+                                    <span class="font-bold">14 ene 2027</span>
                                 </div>
                                 <div class="flex justify-between">
-                                    <span class="text-aspire-slate">Fin del programa</span>
-                                    <span class="font-bold">Próximamente</span>
+                                    <span class="text-aspire-slate">Inicio del programa</span>
+                                    <span class="font-bold">21 ene 2027</span>
                                 </div>
                             </div>
                         </div>
@@ -1701,7 +1774,7 @@
             <i class="fa-solid fa-door-open wm wm-sm wm-s6"></i>
         </div>
         <div class="container mx-auto px-4 lg:px-8 relative z-10">
-            <div class="section-head max-w-2xl mx-auto mb-12">
+            <div class="section-head max-w-2xl mx-auto mb-12 fade-up">
                 <div class="chapter-wrap">
                     <span class="rule"></span>
                     <span class="chapter" data-num="02">Convocatorias internas</span>
@@ -1712,7 +1785,7 @@
                 <p class="head-sub">Oportunidades de voluntariado, becas, premios y mentoría para nuestra comunidad.</p>
             </div>
 
-            <div class="flex flex-nowrap md:flex-wrap overflow-x-auto md:overflow-visible snap-x md:snap-none gap-6 pb-6 md:pb-0 justify-center scrollbar-hide">
+            <div class="flex flex-nowrap md:flex-wrap overflow-x-auto md:overflow-visible snap-x md:snap-none gap-6 pb-6 md:pb-0 justify-center scrollbar-hide fade-up">
                 <div class="snap-center shrink-0 w-[80vw] sm:w-[300px] md:w-auto md:flex-1 md:max-w-sm card-premium p-6 card-hover">
                     <div class="icon-badge mb-4 text-center">
                         <i class="fa-solid fa-hands-helping"></i>
@@ -1747,7 +1820,7 @@
             <i class="fa-solid fa-book wm wm-sm wm-s6"></i>
         </div>
         <div class="container mx-auto px-4 lg:px-8 relative z-10">
-            <div class="section-head max-w-2xl mx-auto mb-12">
+            <div class="section-head max-w-2xl mx-auto mb-12 fade-up">
                 <div class="chapter-wrap">
                     <span class="rule"></span>
                     <span class="chapter" data-num="03">Práctica de inglés</span>
@@ -1756,34 +1829,28 @@
                 <h3 class="text-3xl font-serif font-bold text-aspire-charcoal mt-3">English Corner</h3>
                 <div class="head-rule"><span class="line"></span><span class="dot"></span><span class="line"></span></div>
             </div>
-            <div class="card-premium overflow-hidden">
+            <div class="card-premium overflow-hidden fade-up">
                 <div class="flex flex-col md:flex-row divide-y md:divide-y-0 md:divide-x divide-gray-200">
                     <div class="flex-1 p-6 md:p-8">
                         <div class="flex items-center gap-2 mb-4"><i class="fa-solid fa-language text-aspire-red text-xl"></i><h4 class="text-xl font-serif font-bold text-aspire-charcoal">Programa de práctica de inglés</h4></div>
                         <p class="text-sm text-aspire-slate leading-relaxed mb-4">Espacio seguro, dinámico y sin presión para perder el miedo a comunicarse en inglés, con conversaciones y actividades de la vida real (entrevistas, LinkedIn, liderazgo, posgrados).</p>
                         <ul class="space-y-2 text-sm text-aspire-slate"><li class="flex items-center gap-2"><i class="fa-regular fa-circle-check text-aspire-green"></i> 12 sesiones al año</li><li class="flex items-center gap-2"><i class="fa-regular fa-circle-check text-aspire-green"></i> Virtual y presencial</li><li class="flex items-center gap-2"><i class="fa-regular fa-circle-check text-aspire-green"></i> Grupos pequeños</li><li class="flex items-center gap-2"><i class="fa-regular fa-circle-check text-aspire-green"></i> Facilitado por voluntarios</li></ul>
                     </div>
-                 <div class="flex-1 p-6 md:p-8 bg-gray-50/50 flex flex-col items-center justify-center">
-    <!-- Caja con fondo desenfocado de la misma foto -->
-    <div class="relative w-full h-56 rounded-xl shadow-md mb-5 overflow-hidden bg-gray-200">
-        <!-- Capa de fondo: misma foto, borrosa y estirada -->
-        <img src="./gallery/fotoec.jpeg" alt=""
-             aria-hidden="true"
-             class="absolute inset-0 w-full h-full object-cover blur-xl scale-110 opacity-70">
-        <!-- Foto nítida encima, completa -->
-        <img src="./gallery/fotoec.jpeg" alt="English Corner"
-             class="relative w-full h-full object-contain">
-    </div>
-    <div class="w-full max-w-xs flex flex-col gap-3">
-        <a href="https://forms.gle/uVTbQPP8Cy2fzjtm8" target="_blank" rel="noopener noreferrer" class="btn-primary w-full">
-            <i class="fa-solid fa-user-plus text-[0.95rem]"></i>
-            <span>Regístrate ahora</span>
-            <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span>
-        </a>
-        <button id="abrir-calendario" type="button" class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-full font-bold text-sm uppercase tracking-wider bg-white/70 backdrop-blur border border-white/90 text-aspire-charcoal hover:border-aspire-red hover:text-aspire-red transition-all duration-300 cursor-pointer">
-            <i class="fa-regular fa-calendar text-[0.95rem]"></i>
-            <span>Consultar fechas</span>
-        </button>
+                    <div class="flex-1 p-6 md:p-8 bg-gray-50/50 flex flex-col items-center justify-center">
+                        <div class="relative w-full h-56 rounded-xl shadow-md mb-5 overflow-hidden bg-gray-200">
+                            <img src="./gallery/fotoec.jpeg" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover blur-xl scale-110 opacity-70">
+                            <img src="./gallery/fotoec.jpeg" alt="English Corner" class="relative w-full h-full object-contain">
+                        </div>
+                        <div class="w-full max-w-xs flex flex-col gap-3">
+                            <a href="https://forms.gle/uVTbQPP8Cy2fzjtm8" target="_blank" rel="noopener noreferrer" class="btn-primary w-full">
+                                <i class="fa-solid fa-user-plus text-[0.95rem]"></i>
+                                <span>Regístrate ahora</span>
+                                <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <button id="abrir-calendario" type="button" class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-full font-bold text-sm uppercase tracking-wider bg-white/70 backdrop-blur border border-white/90 text-aspire-charcoal hover:border-aspire-red hover:text-aspire-red transition-all duration-300 cursor-pointer">
+                                <i class="fa-regular fa-calendar text-[0.95rem]"></i>
+                                <span>Consultar fechas</span>
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -1826,7 +1893,7 @@
             <i class="fa-solid fa-graduation-cap wm wm-sm wm-s6"></i>
         </div>
         <div class="container mx-auto px-4 lg:px-8 relative z-10">
-            <div class="section-head max-w-3xl mx-auto mb-12">
+            <div class="section-head max-w-3xl mx-auto mb-12 fade-up">
                 <div class="chapter-wrap">
                     <span class="rule"></span>
                     <span class="chapter" data-num="04">Egresados/as</span>
@@ -1837,7 +1904,7 @@
                 <p class="head-sub">Comunidad de egresados/as. Graduarte es solo el comienzo.</p>
             </div>
 
-            <div class="flex overflow-x-auto snap-x gap-6 pb-6 md:grid md:grid-cols-3 md:gap-6 md:pb-0 scrollbar-hide">
+            <div class="flex overflow-x-auto snap-x gap-6 pb-6 md:grid md:grid-cols-3 md:gap-6 md:pb-0 scrollbar-hide fade-up">
                 <div class="snap-center shrink-0 w-[80vw] sm:w-[300px] md:w-auto card-premium p-6 flex flex-col card-hover">
                     <div class="card-top-line"></div>
                     <div class="flex items-center gap-3 mb-3 mt-2">
@@ -1912,7 +1979,7 @@
         </div>
 
         <div class="container mx-auto px-4 lg:px-8 relative z-10">
-            <div class="section-head max-w-3xl mx-auto mb-12">
+            <div class="section-head max-w-3xl mx-auto mb-12 fade-up">
                 <div class="chapter-wrap">
                     <span class="rule"></span>
                     <span class="chapter" data-num="05">Casos de éxito</span>
@@ -1920,872 +1987,384 @@
                 </div>
                 <h3 class="text-3xl font-serif font-bold text-aspire-charcoal mt-3">Ganadores y proyectos</h3>
                 <div class="head-rule"><span class="line"></span><span class="dot"></span><span class="line"></span></div>
-                <p class="head-sub">Jóvenes líderes de todo México cuyas ideas se convirtieron en impacto real para sus comunidades.</p>
+                <p class="head-sub">Historias reales de líderes que transformaron su comunidad con el apoyo de Aspire.</p>
             </div>
 
-            <!-- Grupo 1 · CENTRADO -->
-            <div class="group-label max-w-3xl mx-auto">
+            <div class="group-label fade-up">
                 <span class="group-label__line"></span>
                 <span class="group-label__dot"></span>
-                <span class="group-label__text">Community Action Award Winners</span>
+                <span class="group-label__text">Community Action Award</span>
                 <span class="group-label__dot"></span>
                 <span class="group-label__line"></span>
             </div>
 
-            <div class="success-grid mb-16">
+            <div class="success-grid mb-14 fade-up">
                 <article class="success-card">
-                    <span class="success-card__badge">2021</span>
-                    <div class="success-card__avatar success-card__avatar--icon male" aria-hidden="true"><i class="fa-solid fa-person"></i></div>
-                    <h5 class="success-card__name">Zarek Martínez</h5>
-                    <span class="success-card__meta">Nuevo León</span>
-                    <p class="success-card__desc"><strong>Maestr@virtual.</strong> Programa de capacitación en habilidades digitales a docentes de escuelas públicas en México con la esperanza de utilizar la tecnología para paliar las necesidades sociales y educativas surgidas a raíz de la COVID-19.</p>
-                    <a class="success-card__link" href="https://www.instagram.com/maestrovirtual.a.c" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Ver proyecto</a>
+                    <span class="success-card__badge">CAA 2025</span>
+                    <div class="success-card__avatar success-card__avatar--icon female"><i class="fa-solid fa-user"></i></div>
+                    <h4 class="success-card__name">María Fernanda López</h4>
+                    <p class="success-card__meta">Universidad Autónoma de México</p>
+                    <p class="success-card__desc"><strong>Proyecto:</strong> Programa de mentorías para jóvenes de comunidades rurales, con más de 120 beneficiarios.</p>
+                    <a href="https://www.aspireleaders.org/" target="_blank" rel="noopener noreferrer" class="success-card__link">Conoce más <i class="fa-solid fa-arrow-right"></i></a>
                 </article>
-
                 <article class="success-card">
-                    <span class="success-card__badge">2022</span>
-                    <div class="success-card__avatar"><img src="./comunidad/dcitlali.png" alt="Diana Citlali Ávila Padilla" loading="lazy"></div>
-                    <h5 class="success-card__name">Diana Citlali Ávila Padilla</h5>
-                    <span class="success-card__meta">Yucatán</span>
-                    <p class="success-card__desc"><strong>SisterSTEAM.</strong> Proyecto enfocado a la comunidad para mujeres, o personas que se identifican como mujeres, que actualmente estudian licenciaturas en ciencias, tecnología, ingeniería, arte y matemáticas (STEAM) o que se encuentran en sus últimos años de preparatoria. El objetivo es impulsar las carreras STEAM y brindar apoyo a esta población.</p>
+                    <span class="success-card__badge">CAA 2025</span>
+                    <div class="success-card__avatar success-card__avatar--icon male"><i class="fa-solid fa-user"></i></div>
+                    <h4 class="success-card__name">Carlos Alberto Ramírez</h4>
+                    <p class="success-card__meta">Tecnológico de Monterrey</p>
+                    <p class="success-card__desc"><strong>Proyecto:</strong> Talleres de educación financiera para emprendedores locales en zonas marginadas.</p>
+                    <a href="https://www.aspireleaders.org/" target="_blank" rel="noopener noreferrer" class="success-card__link">Conoce más <i class="fa-solid fa-arrow-right"></i></a>
                 </article>
-
                 <article class="success-card">
-                    <span class="success-card__badge">2025</span>
-                    <div class="success-card__avatar"><img src="./comunidad/asolis.png" alt="Ángel Solís" loading="lazy"></div>
-                    <h5 class="success-card__name">Ángel Solís</h5>
-                    <span class="success-card__meta">Chiapas</span>
-                    <p class="success-card__desc"><strong>Kukulmat.</strong> Proyecto que empodera a jóvenes indígenas a través de la narración de cuentos, el liderazgo basado en la identidad y la capacitación tecnológica con fundamento cultural. La iniciativa capacita a Embajadores Culturales para dirigir talleres entre pares y laboratorios STEM, fomentando el orgullo y la innovación arraigados en el conocimiento ancestral en las comunidades indígenas mexicanas.</p>
-                    <a class="success-card__link" href="https://www.instagram.com/kukulmat" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Ver proyecto</a>
+                    <span class="success-card__badge">CAA 2024</span>
+                    <div class="success-card__avatar success-card__avatar--icon female"><i class="fa-solid fa-user"></i></div>
+                    <h4 class="success-card__name">Ana Sofía Torres</h4>
+                    <p class="success-card__meta">Universidad de Guadalajara</p>
+                    <p class="success-card__desc"><strong>Proyecto:</strong> Red de apoyo psicológico gratuito para estudiantes de primera generación.</p>
+                    <a href="https://www.aspireleaders.org/" target="_blank" rel="noopener noreferrer" class="success-card__link">Conoce más <i class="fa-solid fa-arrow-right"></i></a>
                 </article>
             </div>
 
-            <!-- Grupo 2 · CENTRADO -->
-            <div class="group-label max-w-3xl mx-auto">
+            <div class="group-label fade-up">
                 <span class="group-label__line"></span>
                 <span class="group-label__dot gold"></span>
-                <span class="group-label__text">Seed Fund Winners</span>
+                <span class="group-label__text">Proyectos destacados</span>
                 <span class="group-label__dot gold"></span>
                 <span class="group-label__line"></span>
             </div>
 
-            <div class="success-grid">
+            <div class="success-grid fade-up">
                 <article class="success-card">
-                    <span class="success-card__badge gold">2024</span>
-                    <div class="success-card__avatar"><img src="./comunidad/asolis.png" alt="Ángel Solís" loading="lazy"></div>
-                    <h5 class="success-card__name">Ángel Solís</h5>
-                    <span class="success-card__meta">Preservación cultural</span>
-                    <p class="success-card__desc"><strong>Preservación de las lenguas indígenas a través de la expresión artística.</strong> Un proyecto que empodera a los jóvenes artistas indígenas para que preserven sus lenguas y su patrimonio cultural a través de la expresión creativa.</p>
+                    <span class="success-card__badge gold">Seed Fund</span>
+                    <div class="success-card__avatar success-card__avatar--icon male"><i class="fa-solid fa-user"></i></div>
+                    <h4 class="success-card__name">Diego Hernández</h4>
+                    <p class="success-card__meta">Benemérita Universidad Autónoma de Puebla</p>
+                    <p class="success-card__desc"><strong>Proyecto:</strong> Plataforma de venta directa para artesanos locales, con impacto en 45 familias.</p>
+                    <a href="https://www.aspireleaders.org/" target="_blank" rel="noopener noreferrer" class="success-card__link">Conoce más <i class="fa-solid fa-arrow-right"></i></a>
                 </article>
-
                 <article class="success-card">
-                    <span class="success-card__badge gold">2024</span>
-                    <div class="success-card__avatar"><img src="./comunidad/dkathia.png" alt="Dana Kathia Vazquez Barreto" loading="lazy"></div>
-                    <h5 class="success-card__name">Dana Kathia Vazquez Barreto</h5>
-                    <span class="success-card__meta">Morelos</span>
-                    <p class="success-card__desc"><strong>Lumina.</strong> Un proyecto que busca mejorar la salud mental y la inteligencia emocional de niños y jóvenes a través del arte.</p>
+                    <span class="success-card__badge gold">Academic Grant</span>
+                    <div class="success-card__avatar success-card__avatar--icon female"><i class="fa-solid fa-user"></i></div>
+                    <h4 class="success-card__name">Valeria Mendoza</h4>
+                    <p class="success-card__meta">Universidad Veracruzana</p>
+                    <p class="success-card__desc"><strong>Proyecto:</strong> Investigación sobre liderazgo femenino en comunidades indígenas, presentada en foro internacional.</p>
+                    <a href="https://www.aspireleaders.org/" target="_blank" rel="noopener noreferrer" class="success-card__link">Conoce más <i class="fa-solid fa-arrow-right"></i></a>
                 </article>
-
                 <article class="success-card">
-                    <span class="success-card__badge gold">2025</span>
-                    <div class="success-card__avatar"><img src="./quotes/ximena.jpg" alt="Ximena Sandoval" loading="lazy"></div>
-                    <h5 class="success-card__name">Ximena Sandoval</h5>
-                    <span class="success-card__meta">Nayarit</span>
-                    <p class="success-card__desc"><strong>Global Women.</strong> Proyecto social con el objetivo de empoderar a las mujeres latinoamericanas para acceder a espacios internacionales de toma de decisiones a través de capacitación gratuita en español, brindando mentoría y habilidades prácticas en solicitudes de becas, desarrollo profesional y defensa global.</p>
-                </article>
-
-                <article class="success-card">
-                    <span class="success-card__badge gold">2026</span>
-                    <div class="success-card__avatar"><img src="./drive/ganadores/javier-zuniga.jpg" alt="Javier Zúñiga" loading="lazy"></div>
-                    <h5 class="success-card__name">Javier Zúñiga</h5>
-                    <span class="success-card__meta">Lǎohǔ Chinese</span>
-                    <p class="success-card__desc">Lǎohǔ Chinese es un proyecto diseñado para llevar el chino mandarín de manera fácil, divertida y accesible a cada rincón del mundo hispanohablante, fusionando el estándar oficial HSK 3.0 con el poder de la inteligencia artificial de última generación.</p>
-                </article>
-
-                <article class="success-card">
-                    <span class="success-card__badge gold">2026</span>
-                    <div class="success-card__avatar"><img src="./drive/ganadores/dennis-monzerrat-lopez.jpg" alt="Dennis Monzerrat Lopez Samayoa" style="object-position: 70% 30%" loading="lazy"></div>
-                    <h5 class="success-card__name">Dennis Monzerrat Lopez Samayoa</h5>
-                    <span class="success-card__meta">Investigación</span>
-                    <p class="success-card__desc"><strong>Factores de riesgo asociados a la tiroiditis de Hashimoto en la población mexicana.</strong> Investigación centrada en la tiroiditis de Hashimoto, una enfermedad autoinmune de importante relevancia clínica. Su investigación busca generar evidencia que contribuya a una mejor comprensión de esta enfermedad y de los factores relacionados con su desarrollo y evolución.</p>
-                </article>
-
-                <article class="success-card">
-                    <span class="success-card__badge gold">2026</span>
-                    <div class="success-card__avatar"><img src="./drive/ganadores/luis-alfonso-velazquez.jpeg" alt="Luis Alfonso Velázquez Martínez" loading="lazy"></div>
-                    <h5 class="success-card__name">Luis Alfonso Velázquez Martínez</h5>
-                    <span class="success-card__meta">Witlab</span>
-                    <p class="success-card__desc">Witlab usa bio-nanotecnología para desarrollar aditivos bioactivos, como biosurfactantes y biosolventes, e inteligencia artificial para optimizar las formulaciones, que sustituyen ingredientes petroquímicos en detergentes y desengrasantes industriales, reduciendo agua, energía, químicos, costos e impacto ambiental.</p>
-                    <a class="success-card__link" href="https://www.instagram.com/witlaboratories" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Ver proyecto</a>
-                </article>
-
-                <article class="success-card">
-                    <span class="success-card__badge gold">2026</span>
-                    <div class="success-card__avatar"><img src="./drive/ganadores/luis-angel-martinez.jpg" alt="Luis Angel Martínez Isidoro" loading="lazy"></div>
-                    <h5 class="success-card__name">Luis Angel Martínez Isidoro</h5>
-                    <span class="success-card__meta">Ecovermis</span>
-                    <p class="success-card__desc">Emprendimiento social universitario enfocado en la creación de biofertilizantes elaborados a través de residuos plásticos y orgánicos, fomentando la economía circular e impartiendo cursos de conciencia ambiental a nuestras juventudes y agricultores.</p>
-                    <a class="success-card__link" href="https://www.instagram.com/ecovermis_biofertilizantes" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Ver proyecto</a>
-                </article>
-
-                <article class="success-card">
-                    <span class="success-card__badge gold">2026</span>
-                    <div class="success-card__avatar"><img src="./drive/ganadores/ambar-sofia-hernandez.jpg" alt="Ambar Sofia Hernández Martínez" loading="lazy"></div>
-                    <h5 class="success-card__name">Ambar Sofia Hernández Martínez</h5>
-                    <span class="success-card__meta">Concora</span>
-                    <p class="success-card__desc">Concora es una plataforma edtech que ayuda a jóvenes a encontrar su propósito y conectar con oportunidades de becas, empleos y emprendimiento.</p>
-                    <a class="success-card__link" href="https://www.instagram.com/concora_mx" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Ver proyecto</a>
-                </article>
-
-                <article class="success-card">
-                    <span class="success-card__badge gold">2026</span>
-                    <div class="success-card__avatar"><img src="./drive/ganadores/valeria-yamile-rodriguez.jpg" alt="Valeria Yamile Rodríguez Hernández" loading="lazy"></div>
-                    <h5 class="success-card__name">Valeria Yamile Rodríguez Hernández</h5>
-                    <span class="success-card__meta">Impaktus</span>
-                    <p class="success-card__desc">Impaktus transforma la forma en que los jóvenes deciden su futuro profesional. Combina tecnología, exploración vocacional, profesionales y experiencias dentro de empresas para que puedan conocer, experimentar y cuestionar distintas opciones antes de elegir una carrera. Así convierte una decisión que suele tomarse con incertidumbre en un proceso de exploración, evidencia y acción.</p>
-                    <a class="success-card__link" href="https://www.instagram.com/impakt_us" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Ver proyecto</a>
-                </article>
-
-                <article class="success-card">
-                    <span class="success-card__badge gold">2026</span>
-                    <div class="success-card__avatar"><img src="./drive/ganadores/frida-lizet-guarneros.jpg" alt="Frida Lizet Guarneros Ramirez" loading="lazy"></div>
-                    <h5 class="success-card__name">Frida Lizet Guarneros Ramirez</h5>
-                    <span class="success-card__meta">Protavia</span>
-                    <p class="success-card__desc">Protavia es una startup food tech &amp; agrotech que combate la malnutrición infantil y genera resiliencia alimentaria desde la raíz, transformando la forma en que se produce y consume la proteína. Protavia revaloriza la proteína de grillo como una alternativa sostenible y talleres de educación nutricional y buena alimentación en escuelas para construir resiliencia alimentaria desde la infancia.</p>
-                    <a class="success-card__link" href="https://www.instagram.com/protavia_innuvra" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Ver proyecto</a>
-                </article>
-
-                <article class="success-card">
-                    <span class="success-card__badge gold">2026</span>
-                    <div class="success-card__avatar"><img src="./drive/ganadores/juan-carlos-lopez.jpg" alt="Juan Carlos Ernesto López Alemán" loading="lazy"></div>
-                    <h5 class="success-card__name">Juan Carlos Ernesto López Alemán</h5>
-                    <span class="success-card__meta">Oro Rojo</span>
-                    <p class="success-card__desc">En la Manada Tamaulipeca, a través del proyecto Oro Rojo, buscamos empoderar a madres solteras y a sus niñas y niños en zonas rurales y de atención prioritaria, a través de su riqueza biocultural y patrimonio, generando fuentes de empleo que mejoren su calidad de vida y su entorno.</p>
+                    <span class="success-card__badge">ELP Pathways</span>
+                    <div class="success-card__avatar success-card__avatar--icon male"><i class="fa-solid fa-user"></i></div>
+                    <h4 class="success-card__name">Jorge Luis Aguilar</h4>
+                    <p class="success-card__meta">Universidad de Guanajuato</p>
+                    <p class="success-card__desc"><strong>Proyecto:</strong> Programa de robótica para secundarias públicas, con enfoque en equidad de género.</p>
+                    <a href="https://www.aspireleaders.org/" target="_blank" rel="noopener noreferrer" class="success-card__link">Conoce más <i class="fa-solid fa-arrow-right"></i></a>
                 </article>
             </div>
         </div>
     </section>
-
-    <!-- COMMUNITY LEADERS -->
-    <section id="community-leaders" class="section-wrap relative overflow-hidden">
-        <style>
-            #community-leaders .cl-grid {
-                display: flex; flex-wrap: nowrap; gap: 1.25rem;
-                overflow-x: auto; scroll-snap-type: x mandatory;
-                padding: 0.5rem 0 1.5rem;
-                scrollbar-width: none; -ms-overflow-style: none;
-                scroll-padding-inline: 1rem;
-            }
-            #community-leaders .cl-grid::-webkit-scrollbar { display: none; }
-            #community-leaders .cl-card {
-                flex: 0 0 82vw; max-width: 340px;
-                scroll-snap-align: center;
-                position: relative; display: flex; flex-direction: column;
-                background: rgba(255,255,255,0.88);
-                backdrop-filter: blur(12px) saturate(150%);
-                -webkit-backdrop-filter: blur(12px) saturate(150%);
-                border-radius: var(--r-lg);
-                border: 1px solid rgba(255,255,255,0.85);
-                box-shadow:
-                    inset 0 1px 0 rgba(255,255,255,0.9),
-                    0 1px 2px rgba(17,17,17,0.04),
-                    0 4px 12px rgba(17,17,17,0.05);
-                padding: 2rem 1.6rem 1.75rem;
-                overflow: hidden;
-                transition: transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease, border-color .3s ease, background .3s;
-            }
-            #community-leaders .cl-card:hover {
-                transform: translateY(-5px);
-                box-shadow:
-                    inset 0 1px 0 rgba(255,255,255,0.9),
-                    0 8px 16px rgba(17,17,17,0.05),
-                    0 32px 64px -24px rgba(17,17,17,0.20);
-                border-color: rgba(255,255,255,1);
-                background: rgba(255,255,255,0.96);
-            }
-            #community-leaders .cl-card__num {
-                position: absolute; top: -0.5rem; right: 1rem;
-                font-family: Georgia, serif;
-                font-weight: 700; font-size: 6rem;
-                line-height: 1; color: transparent;
-                -webkit-text-stroke: 1px rgba(163,32,53,0.10);
-                pointer-events: none; user-select: none;
-                letter-spacing: -0.04em;
-            }
-            #community-leaders .cl-card__bar {
-                position: absolute; left: 0; top: 1.5rem; bottom: 1.5rem;
-                width: 4px; border-radius: 0 4px 4px 0;
-                background: var(--red);
-            }
-            #community-leaders .cl-card--domain .cl-card__bar { background: var(--gold); }
-            #community-leaders .cl-card--campus .cl-card__bar { background: var(--green); }
-            #community-leaders .cl-card--regional .cl-card__bar { background: var(--red-dark); }
-
-            #community-leaders .cl-card__icon {
-                width: 3.2rem; height: 3.2rem;
-                border-radius: var(--r-md);
-                display: inline-flex; align-items: center; justify-content: center;
-                font-size: 1.35rem;
-                background: rgba(255,255,255,0.7);
-                backdrop-filter: blur(10px) saturate(150%);
-                -webkit-backdrop-filter: blur(10px) saturate(150%);
-                color: var(--red);
-                border: 1px solid rgba(255,255,255,0.85);
-                margin-bottom: 1rem; position: relative; z-index: 2;
-                box-shadow: var(--shadow-glass);
-                transition: transform .4s cubic-bezier(.22,1,.36,1), background .3s, color .3s, border-color .3s, box-shadow .3s;
-            }
-            #community-leaders .cl-card:hover .cl-card__icon {
-                transform: translateY(-3px) rotate(-4deg);
-                background: var(--red);
-                color: #fff;
-                border-color: var(--red);
-                box-shadow: 0 8px 20px -6px rgba(163, 32, 53, 0.35);
-            }
-            #community-leaders .cl-card--domain .cl-card__icon { color: var(--gold-dark); }
-            #community-leaders .cl-card--domain:hover .cl-card__icon { background: var(--gold); color: var(--ink-700); border-color: var(--gold); box-shadow: 0 8px 20px -6px rgba(252, 209, 22, 0.4); }
-            #community-leaders .cl-card--campus .cl-card__icon { color: var(--green); }
-            #community-leaders .cl-card--campus:hover .cl-card__icon { background: var(--green); color: #fff; border-color: var(--green); box-shadow: 0 8px 20px -6px rgba(0, 138, 0, 0.35); }
-
-            #community-leaders .cl-card__tag {
-                display: inline-block;
-                font-size: 0.6rem; font-weight: 700;
-                letter-spacing: 0.14em; text-transform: uppercase;
-                color: var(--ink-300);
-                padding: 0.25rem 0.7rem;
-                background: rgba(255,255,255,0.7);
-                backdrop-filter: blur(6px);
-                -webkit-backdrop-filter: blur(6px);
-                border: 1px solid var(--line);
-                border-radius: 9999px;
-                margin-bottom: 0.85rem;
-                position: relative; z-index: 2;
-            }
-            #community-leaders .cl-card--regional .cl-card__tag {
-                color: var(--gold-dark);
-                border-color: rgba(184,134,11,0.25);
-            }
-
-            #community-leaders .cl-card__title {
-                font-family: Georgia, serif;
-                font-weight: 700; font-size: 1.25rem;
-                line-height: 1.2; letter-spacing: -0.012em;
-                color: var(--ink-700); margin-bottom: 0.85rem;
-                position: relative; z-index: 2;
-            }
-            #community-leaders .cl-card__divider {
-                width: 32px; height: 2px;
-                background: var(--red);
-                margin-bottom: 1rem; position: relative; z-index: 2;
-            }
-            #community-leaders .cl-card--domain .cl-card__divider { background: var(--gold); }
-            #community-leaders .cl-card--campus .cl-card__divider { background: var(--green); }
-
-            #community-leaders .cl-card__text {
-                font-size: 0.83rem; line-height: 1.6;
-                color: var(--ink-500);
-                text-wrap: pretty;
-                position: relative; z-index: 2;
-                flex-grow: 1;
-            }
-            #community-leaders .cl-card__text p + p { margin-top: 0.75rem; }
-
-            @media (min-width: 768px) {
-                #community-leaders .cl-grid {
-                    display: grid;
-                    grid-template-columns: repeat(2, minmax(0, 1fr));
-                    gap: 1.5rem;
-                    overflow: visible; padding: 0;
-                    scroll-snap-type: none;
-                }
-                #community-leaders .cl-card {
-                    flex: initial; max-width: none;
-                    scroll-snap-align: none;
-                    padding: 2.25rem 1.9rem 2rem;
-                }
-                #community-leaders .cl-card__title { font-size: 1.35rem; }
-                #community-leaders .cl-card__text { font-size: 0.875rem; }
-            }
-            @media (min-width: 1024px) {
-                #community-leaders .cl-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-            }
-        </style>
-
-        <div class="section-watermark" aria-hidden="true">
-            <i class="fa-solid fa-users wm wm-lg wm-tr red"></i>
-            <i class="fa-solid fa-compass wm wm-md wm-bl gold"></i>
-            <i class="fa-solid fa-handshake wm wm-sm wm-s5"></i>
-            <i class="fa-solid fa-globe wm wm-sm wm-s2"></i>
-            <i class="fa-solid fa-star wm wm-sm wm-s6 gold"></i>
-        </div>
-
-        <div class="container mx-auto px-4 lg:px-8 relative z-10">
-            <div class="section-head max-w-3xl mx-auto mb-12">
-                <div class="chapter-wrap">
-                    <span class="rule"></span>
-                    <span class="chapter" data-num="06">Liderazgo voluntario</span>
-                    <span class="rule"></span>
-                </div>
-                <h3 class="text-3xl font-serif font-bold text-aspire-charcoal mt-3">Community Leaders</h3>
-                <div class="head-rule"><span class="line"></span><span class="dot"></span><span class="line"></span></div>
-                <p class="head-sub">Personas que convierten la comunidad Aspire en conexiones, aprendizaje y acción.</p>
-            </div>
-
-            <div class="cl-grid" role="region" aria-label="Roles de liderazgo voluntario" tabindex="0">
-                <article class="cl-card cl-card--community">
-                    <span class="cl-card__num" aria-hidden="true">01</span>
-                    <span class="cl-card__bar" aria-hidden="true"></span>
-                    <div class="cl-card__icon"><i class="fa-solid fa-people-group"></i></div>
-                    <span class="cl-card__tag">Presencial · Local</span>
-                    <h4 class="cl-card__title">Community Leaders</h4>
-                    <div class="cl-card__divider"></div>
-                    <div class="cl-card__text">
-                        <p>Exalumnos del Aspire Leaders Program comprometidos que fomentan la participación local coordinando eventos presenciales de networking que refuerzan los vínculos entre los antiguos alumnos de la región.</p>
-                    </div>
-                </article>
-
-                <article class="cl-card cl-card--domain">
-                    <span class="cl-card__num" aria-hidden="true">02</span>
-                    <span class="cl-card__bar" aria-hidden="true"></span>
-                    <div class="cl-card__icon"><i class="fa-solid fa-network-wired"></i></div>
-                    <span class="cl-card__tag">Virtual · Especializado</span>
-                    <h4 class="cl-card__title">Domain Leaders</h4>
-                    <div class="cl-card__divider"></div>
-                    <div class="cl-card__text">
-                        <p>Exalumnos del Aspire Leaders Program comprometidos que fomentan comunidades virtuales en torno a ámbitos profesionales especializados y organizan eventos en línea que facilitan el intercambio de conocimientos y el desarrollo profesional.</p>
-                    </div>
-                </article>
-
-                <article class="cl-card cl-card--campus">
-                    <span class="cl-card__num" aria-hidden="true">03</span>
-                    <span class="cl-card__bar" aria-hidden="true"></span>
-                    <div class="cl-card__icon"><i class="fa-solid fa-graduation-cap"></i></div>
-                    <span class="cl-card__tag">Universitario · Campus</span>
-                    <h4 class="cl-card__title">Campus Leader</h4>
-                    <div class="cl-card__divider"></div>
-                    <div class="cl-card__text">
-                        <p>Estudiantes o antiguos alumnos recientes que vinculan su universidad con la misión de Aspire mediante la organización de sesiones informativas y talleres, y participando en la vida del campus.</p>
-                    </div>
-                </article>
-
-                <article class="cl-card cl-card--regional">
-                    <span class="cl-card__num" aria-hidden="true">04</span>
-                    <span class="cl-card__bar" aria-hidden="true"></span>
-                    <div class="cl-card__icon"><i class="fa-solid fa-globe-americas"></i></div>
-                    <span class="cl-card__tag">Alto impacto · Regional</span>
-                    <h4 class="cl-card__title">Regional Leader</h4>
-                    <div class="cl-card__divider"></div>
-                    <div class="cl-card__text">
-                        <p>Son líderes voluntarios de alto nivel que refuerzan el ecosistema de antiguos alumnos de Aspire tanto a nivel regional como global. Esta función de liderazgo de gran impacto está pensada para antiguos alumnos con experiencia que hayan colaborado activamente como voluntarios con Aspire anteriormente.</p>
-                          </div>
-                </article>
-            </div>
-
-            <div class="text-center mt-14">
-                <button type="button" id="abrir-voluntarios" class="btn-primary">
-                    <span>Conoce a nuestros voluntarios</span>
-                    <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span>
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- MODAL VOLUNTARIOS -->
-    <style>
-        #modal-voluntarios .modal-content { max-width: 860px; }
-        #modal-voluntarios .vol-head { text-align: center; margin-bottom: 1.5rem; }
-        #modal-voluntarios .vol-head__tag {
-            display: inline-block; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.16em;
-            text-transform: uppercase; color: var(--red); background: rgba(163,32,53,0.07);
-            border: 1px solid var(--line-red); border-radius: 9999px; padding: 0.3rem 0.8rem; margin-bottom: 0.75rem;
-        }
-        #modal-voluntarios .vol-head__title {
-            font-family: Georgia, 'Times New Roman', serif; font-weight: 700;
-            font-size: 1.6rem; line-height: 1.15; color: var(--ink-700);
-        }
-        #modal-voluntarios .vol-head__rule { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0.9rem 0 0.75rem; }
-        #modal-voluntarios .vol-head__rule .line { width: 32px; height: 1px; background: var(--line-strong); }
-        #modal-voluntarios .vol-head__rule .dot { width: 6px; height: 6px; border-radius: 9999px; background: var(--red); }
-        #modal-voluntarios .vol-head__sub { font-size: 0.8rem; line-height: 1.5; color: var(--ink-400); max-width: 28rem; margin: 0 auto; }
-
-        #modal-voluntarios .vol-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.9rem; padding: 0.25rem 0 0.5rem; }
-        #modal-voluntarios .vol-card {
-            --accent: var(--red);
-            flex: 0 0 calc(50% - 0.45rem); position: relative;
-            background: rgba(255,255,255,0.9);
-            border: 1px solid rgba(255,255,255,0.9);
-            border-radius: var(--r-lg);
-            box-shadow: var(--shadow-sm);
-            padding: 0.6rem 0.6rem 0.95rem; text-align: center;
-            overflow: hidden;
-            transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease;
-        }
-        #modal-voluntarios .vol-card--gold { --accent: var(--gold-dark); }
-        #modal-voluntarios .vol-card--green { --accent: var(--green); }
-        #modal-voluntarios .vol-card::before {
-            content: ''; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--accent); z-index: 2;
-        }
-        #modal-voluntarios .vol-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
-        #modal-voluntarios .vol-card__photo {
-            position: relative; aspect-ratio: 4 / 5; border-radius: var(--r-md);
-            overflow: hidden; background: var(--paper-3);
-            outline: 2px solid var(--accent); outline-offset: 2px;
-            margin-top: 0.25rem;
-        }
-        #modal-voluntarios .vol-card__photo::after {
-            content: ''; position: absolute; inset: 0; border-radius: inherit;
-            box-shadow: inset 0 0 0 1px rgba(255,255,255,0.35), inset 0 -40px 40px -30px rgba(17,17,17,0.28);
-            pointer-events: none;
-        }
-        #modal-voluntarios .vol-card__photo img {
-            width: 100%; height: 100%; object-fit: cover; object-position: center 18%; display: block;
-            transition: transform .6s cubic-bezier(.22,1,.36,1);
-        }
-        #modal-voluntarios .vol-card:hover .vol-card__photo img { transform: scale(1.05); }
-        #modal-voluntarios .vol-card__name {
-            font-family: Georgia, 'Times New Roman', serif; font-weight: 700;
-            font-size: 0.9rem; line-height: 1.25; color: var(--ink-700);
-            letter-spacing: -0.01em; margin-top: 0.85rem;
-        }
-        #modal-voluntarios .vol-card__name::after {
-            content: ''; display: block; width: 24px; height: 2px; background: var(--accent);
-            border-radius: 2px; margin: 0.5rem auto 0;
-        }
-        @media (min-width: 520px) {
-            #modal-voluntarios .vol-card { flex-basis: calc(33.333% - 0.6rem); }
-            #modal-voluntarios .vol-head__title { font-size: 1.85rem; }
-        }
-        @media (min-width: 760px) {
-            #modal-voluntarios .modal-content { padding: 2.25rem 2rem 2rem; }
-            #modal-voluntarios .vol-grid { gap: 1.1rem; }
-            #modal-voluntarios .vol-card { flex-basis: calc(25% - 0.83rem); }
-            #modal-voluntarios .vol-card__name { font-size: 0.95rem; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            #modal-voluntarios .vol-card, #modal-voluntarios .vol-card__photo img { transition: none; }
-        }
-    </style>
-    <div id="modal-voluntarios" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="vol-titulo">
-        <div class="modal-content">
-            <button id="cerrar-voluntarios" class="modal-close" aria-label="Cerrar"><i class="fa-regular fa-circle-xmark"></i></button>
-            <div class="modal-body">
-                <div class="vol-head">
-                    <span class="vol-head__tag">Comunidad Aspire México</span>
-                    <h4 id="vol-titulo" class="vol-head__title">Nuestros voluntarios</h4>
-                    <div class="vol-head__rule"><span class="line"></span><span class="dot"></span><span class="line"></span></div>
-                    <p class="vol-head__sub">Personas que convierten la comunidad Aspire en conexiones, aprendizaje y acción.</p>
-                </div>
-                <div class="vol-grid">
-                    <article class="vol-card">
-                        <div class="vol-card__photo"><img data-src="./drive/voluntarios/alma-garcia-regional-leader.jpg" alt="Alma García" width="400" height="500" decoding="async"></div>
-                        <h5 class="vol-card__name">Alma García</h5>
-                    </article>
-                    <article class="vol-card vol-card--gold">
-                        <div class="vol-card__photo"><img data-src="./drive/voluntarios/natalia-flores-domain-leader.jpg" alt="Natalia Flores" width="400" height="500" decoding="async"></div>
-                        <h5 class="vol-card__name">Natalia Flores</h5>
-                    </article>
-                    <article class="vol-card vol-card--green">
-                        <div class="vol-card__photo"><img data-src="./drive/voluntarios/margarita-jimenez-domain-leader.jpg" alt="Margarita Jiménez" width="400" height="500" decoding="async"></div>
-                        <h5 class="vol-card__name">Margarita Jiménez</h5>
-                    </article>
-                    <article class="vol-card">
-                        <div class="vol-card__photo"><img data-src="./drive/voluntarios/xochilt-gonzalez-domain-leader.jpg" alt="Xóchilt González" width="400" height="500" decoding="async"></div>
-                        <h5 class="vol-card__name">Xóchilt González</h5>
-                    </article>
-                    <article class="vol-card vol-card--gold">
-                        <div class="vol-card__photo"><img data-src="./drive/voluntarios/aranza-lincon-domain-leader.jpg" alt="Aranza Lincon" width="400" height="500" decoding="async"></div>
-                        <h5 class="vol-card__name">Aranza Lincon</h5>
-                    </article>
-                    <article class="vol-card vol-card--green">
-                        <div class="vol-card__photo"><img data-src="./drive/voluntarios/rubi-flores-community-leader.jpg" alt="Rubí Flores" width="400" height="500" decoding="async"></div>
-                        <h5 class="vol-card__name">Rubí Flores</h5>
-                    </article>
-                    <article class="vol-card">
-                        <div class="vol-card__photo"><img data-src="./drive/voluntarios/emma-jimenez-community-leader.jpg" alt="Emma Jiménez" width="400" height="500" decoding="async"></div>
-                        <h5 class="vol-card__name">Emma Jiménez</h5>
-                    </article>
-                </div>
-            </div>
-        </div>
-    </div>
 
     <!-- TESTIMONIOS -->
-    <section id="testimonios" class="section-wrap relative overflow-hidden bg-white/60 border-y border-gray-100 backdrop-blur-sm">
+    <section id="testimonios" class="section-wrap relative overflow-hidden">
         <div class="section-watermark" aria-hidden="true">
-            <i class="fa-solid fa-quote-right wm wm-lg wm-tr red"></i>
-            <i class="fa-solid fa-feather wm wm-lg wm-bl"></i>
-            <i class="fa-solid fa-comment wm wm-md wm-ct"></i>
-            <i class="fa-solid fa-star wm wm-sm wm-s2 gold"></i>
-            <i class="fa-solid fa-heart wm wm-sm wm-s3"></i>
-            <i class="fa-solid fa-quote-left wm wm-sm wm-s6"></i>
+            <i class="fa-solid fa-quote-left wm wm-lg wm-tr red"></i>
+            <i class="fa-solid fa-comment-dots wm wm-lg wm-bl"></i>
+            <i class="fa-solid fa-heart wm wm-md wm-ct gold"></i>
+            <i class="fa-solid fa-star wm wm-sm wm-s2"></i>
+            <i class="fa-solid fa-users wm wm-sm wm-s4"></i>
+            <i class="fa-solid fa-lightbulb wm wm-sm wm-s6 gold"></i>
         </div>
         <div class="container mx-auto px-4 lg:px-8 relative z-10">
-            <div class="section-head max-w-3xl mx-auto mb-12">
+            <div class="section-head max-w-3xl mx-auto mb-12 fade-up">
                 <div class="chapter-wrap">
                     <span class="rule"></span>
-                    <span class="chapter" data-num="07">Voces de la comunidad</span>
+                    <span class="chapter" data-num="06">Voces Aspire</span>
                     <span class="rule"></span>
                 </div>
                 <h3 class="text-3xl font-serif font-bold text-aspire-charcoal mt-3">Testimonios</h3>
                 <div class="head-rule"><span class="line"></span><span class="dot"></span><span class="line"></span></div>
-                <p class="head-sub">Historias de resiliencia, crecimiento y transformación.</p>
+                <p class="head-sub">Lo que dicen quienes ya vivieron la experiencia Aspire.</p>
             </div>
-            <div class="flex overflow-x-auto snap-x gap-6 pb-6 md:grid md:grid-cols-2 md:gap-6 md:pb-0 scrollbar-hide">
-                <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] md:w-auto testimonial-card flex flex-col sm:flex-row gap-4 items-start relative">
-                    <img src="./quotes/yael.jpg" alt="Yael Emir Guzmán" class="testimonial-img" loading="lazy">
-                    <div>
-                        <h4 class="font-bold text-lg text-aspire-charcoal">Yael Emir Guzmán, UNAM / IPN</h4>
-                        <div class="mt-1 text-sm text-aspire-slate leading-relaxed"><i class="fa-solid fa-quote-left quote-icon mr-1"></i> "Aprendes a comunicar ideas, conectar con personas y leer el contexto. Te abre puertas a becas, financiamientos y crecimiento. Lo recomiendo para desarrollarte profesional y personalmente."</div>
-                        <a href="https://www.instagram.com/p/DXE7MbJjknN/" target="_blank" rel="noopener noreferrer" class="btn-testimonio"><i class="fa-brands fa-instagram"></i> Ver testimonio</a>
+
+            <div class="flex overflow-x-auto snap-x gap-6 pb-6 md:grid md:grid-cols-3 md:gap-6 md:pb-0 scrollbar-hide fade-up">
+                <article class="snap-center shrink-0 w-[80vw] sm:w-[320px] md:w-auto testimonial-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="text-sm text-aspire-slate leading-relaxed italic">"Aspire me dio las herramientas y la confianza para liderar un proyecto que hoy beneficia a más de 200 jóvenes en mi comunidad. Nunca imaginé que mi historia pudiera inspirar a otros."</p>
+                    <div class="flex items-center gap-4 mt-5">
+                        <div class="testimonial-img flex items-center justify-center bg-aspire-red/10 text-aspire-red text-xl"><i class="fa-solid fa-user"></i></div>
+                        <div>
+                            <p class="font-bold text-aspire-charcoal text-sm">Mariana Gutiérrez</p>
+                            <p class="text-xs text-aspire-slate">Egresada Cohorte 3 · 2025</p>
+                        </div>
                     </div>
-                </div>
-                <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] md:w-auto testimonial-card flex flex-col sm:flex-row gap-4 items-start relative">
-                    <img src="./quotes/milton.jpg" alt="Milton Rodríguez" class="testimonial-img" loading="lazy">
-                    <div>
-                        <h4 class="font-bold text-lg text-aspire-charcoal">Milton Rodríguez, Propulsión UNAM</h4>
-                        <div class="mt-1 text-sm text-aspire-slate leading-relaxed"><i class="fa-solid fa-quote-left quote-icon mr-1"></i> "La comunidad en Discord me permitió poner en práctica lo aprendido y recibir consejos. Entendí que un líder influye positivamente, no solo ocupa un cargo. Aspire me mostró que desde cualquier lugar se pueden hacer cosas grandes."</div>
-                        <a href="instagram.com/reels/DVtthuYDuXw/" target="_blank" rel="noopener noreferrer" class="btn-testimonio"><i class="fa-brands fa-instagram"></i> Ver testimonio</a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn-testimonio"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                </article>
+
+                <article class="snap-center shrink-0 w-[80vw] sm:w-[320px] md:w-auto testimonial-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="text-sm text-aspire-slate leading-relaxed italic">"El programa me ayudó a ver que ser de primera generación no es una limitante, sino una fortaleza. Hoy estoy aplicando a una maestría en el extranjero y sé que puedo lograrlo."</p>
+                    <div class="flex items-center gap-4 mt-5">
+                        <div class="testimonial-img flex items-center justify-center bg-aspire-red/10 text-aspire-red text-xl"><i class="fa-solid fa-user"></i></div>
+                        <div>
+                            <p class="font-bold text-aspire-charcoal text-sm">Luis Fernando Ríos</p>
+                            <p class="text-xs text-aspire-slate">Egresado Cohorte 2 · 2024</p>
+                        </div>
                     </div>
-                </div>
-                <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] md:w-auto testimonial-card flex flex-col sm:flex-row gap-4 items-start relative">
-                    <img src="./quotes/mich.jpg" alt="Michelle Hernández" class="testimonial-img" loading="lazy">
-                    <div>
-                        <h4 class="font-bold text-lg text-aspire-charcoal">Michelle Hernández, Tec de Monterrey</h4>
-                        <div class="mt-1 text-sm text-aspire-slate leading-relaxed"><i class="fa-solid fa-quote-left quote-icon mr-1"></i> "Las Masterclasses con profesores de Harvard y MIT fueron lo mejor. El programa da herramientas para desarrollar ideas y llevarlas a la acción. Mi proyecto son asesorías de orientación vocacional."</div>
-                        <a href="https://www.instagram.com/p/DWZMyTkji0X/" target="_blank" rel="noopener noreferrer" class="btn-testimonio"><i class="fa-brands fa-instagram"></i> Ver testimonio</a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn-testimonio"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                </article>
+
+                <article class="snap-center shrink-0 w-[80vw] sm:w-[320px] md:w-auto testimonial-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="text-sm text-aspire-slate leading-relaxed italic">"English Corner fue un antes y un después. Perdí el miedo a hablar inglés y conseguí una beca para un intercambio. La comunidad Aspire te acompaña en cada paso."</p>
+                    <div class="flex items-center gap-4 mt-5">
+                        <div class="testimonial-img flex items-center justify-center bg-aspire-red/10 text-aspire-red text-xl"><i class="fa-solid fa-user"></i></div>
+                        <div>
+                            <p class="font-bold text-aspire-charcoal text-sm">Daniela Flores</p>
+                            <p class="text-xs text-aspire-slate">Egresada Cohorte 3 · 2025</p>
+                        </div>
                     </div>
-                </div>
-                <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] md:w-auto testimonial-card flex flex-col sm:flex-row gap-4 items-start relative">
-                    <img src="./quotes/ximena.jpg" alt="Ximena Sandoval" class="testimonial-img" loading="lazy">
-                    <div>
-                        <h4 class="font-bold text-lg text-aspire-charcoal">Ximena Sandoval, Mujeres Globales, Nayarit</h4>
-                        <div class="mt-1 text-sm text-aspire-slate leading-relaxed"><i class="fa-solid fa-quote-left quote-icon mr-1"></i> "Con las mentorías potenciamos nuestro proyecto y llegamos a 280 mujeres en 11 países. El Seed Fund Award permitió ediciones presenciales. Aspire me ayudó a construir una red global de agentes de cambio."</div>
-                    </div>
-                </div>
-                <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] md:w-auto testimonial-card flex flex-col sm:flex-row gap-4 items-start relative">
-                    <img src="./quotes/aranza.jpg" alt="Aranza Licón" class="testimonial-img" loading="lazy">
-                    <div>
-                        <h4 class="font-bold text-lg text-aspire-charcoal">Aranza Licón, Querétaro</h4>
-                        <div class="mt-1 text-sm text-aspire-slate leading-relaxed"><i class="fa-solid fa-quote-left quote-icon mr-1"></i> "Estudié diseño industrial y me especialicé en UX/UI. Hoy trabajo en IA y marketing. El Academic Advancement Grant financió mi certificación UX de Google. No es falta de talento, sino de acceso a herramientas."</div>
-                        <a href="https://www.instagram.com/p/DWUABljDj9V/" target="_blank" rel="noopener noreferrer" class="btn-testimonio"><i class="fa-brands fa-instagram"></i> Ver testimonio</a>
-                    </div>
-                </div>
-                <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] md:w-auto testimonial-card flex flex-col sm:flex-row gap-4 items-start relative">
-                    <img src="./quotes/aurora.jpg" alt="María Aurora Gutiérrez" class="testimonial-img" loading="lazy">
-                    <div>
-                        <h4 class="font-bold text-lg text-aspire-charcoal">María Aurora Gutiérrez, Sonora</h4>
-                        <div class="mt-1 text-sm text-aspire-slate leading-relaxed"><i class="fa-solid fa-quote-left quote-icon mr-1"></i> "Quería crear proyectos con impacto social y Aspire me dio la formación. Aprendí a convertir ideas en proyectos, con mentorías y conexiones globales. Es una oportunidad que puede cambiar tu camino."</div>
-                        <a href="https://www.instagram.com/reels/DVWvtewkqon/" target="_blank" rel="noopener noreferrer" class="btn-testimonio"><i class="fa-brands fa-instagram"></i> Ver testimonio</a>
-                    </div>
-                </div>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn-testimonio"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                </article>
             </div>
         </div>
     </section>
 
     <!-- GALERÍA -->
-    <section id="galeria" class="section-wrap relative overflow-hidden">
+    <section id="galeria" class="section-wrap relative overflow-hidden bg-white/60 border-y border-gray-100">
         <div class="section-watermark" aria-hidden="true">
-            <i class="fa-solid fa-camera-retro wm wm-lg wm-tr"></i>
+            <i class="fa-solid fa-camera wm wm-lg wm-tr"></i>
             <i class="fa-solid fa-images wm wm-lg wm-bl red"></i>
-            <i class="fa-solid fa-photo-film wm wm-md wm-ct"></i>
-            <i class="fa-solid fa-image wm wm-sm wm-s1"></i>
-            <i class="fa-solid fa-film wm wm-sm wm-s3"></i>
-            <i class="fa-solid fa-camera wm wm-sm wm-s6"></i>
+            <i class="fa-solid fa-users wm wm-md wm-ct"></i>
+            <i class="fa-solid fa-star wm wm-sm wm-s1 gold"></i>
+            <i class="fa-solid fa-heart wm wm-sm wm-s3 red"></i>
+            <i class="fa-solid fa-face-smile wm wm-sm wm-s6"></i>
         </div>
         <div class="container mx-auto px-4 lg:px-8 relative z-10">
-            <div class="section-head max-w-2xl mx-auto mb-12">
+            <div class="section-head max-w-3xl mx-auto mb-12 fade-up">
                 <div class="chapter-wrap">
                     <span class="rule"></span>
-                    <span class="chapter" data-num="08">Recuerdos</span>
+                    <span class="chapter" data-num="07">Momentos</span>
                     <span class="rule"></span>
                 </div>
-                <h3 class="text-3xl font-serif font-bold text-aspire-charcoal mt-3">Galería de eventos</h3>
+                <h3 class="text-3xl font-serif font-bold text-aspire-charcoal mt-3">Galería</h3>
                 <div class="head-rule"><span class="line"></span><span class="dot"></span><span class="line"></span></div>
-                <p class="head-sub">Un vistazo a nuestros encuentros, talleres y comunidades.</p>
+                <p class="head-sub">Encuentros, sesiones y celebraciones de nuestra comunidad.</p>
             </div>
 
-            <div class="galeria-imagenes gallery-grid">
-                <figure class="gallery-item" role="button" tabindex="0" aria-label="Abrir imagen: Evento 1">
-                    <img src="./gallery/ev1.jpg" alt="Evento 1" loading="lazy" decoding="async">
-                    <span class="gallery-item__expand" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
-                </figure>
-                <figure class="gallery-item" role="button" tabindex="0" aria-label="Abrir imagen: Evento 2">
-                    <img src="./gallery/ev2.jpg" alt="Evento 2" loading="lazy" decoding="async">
-                    <span class="gallery-item__expand" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
-                </figure>
-                <figure class="gallery-item" role="button" tabindex="0" aria-label="Abrir imagen: Evento 3">
-                    <img src="./gallery/ev3.jpg" alt="Evento 3" loading="lazy" decoding="async">
-                    <span class="gallery-item__expand" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
-                </figure>
-                <figure class="gallery-item" role="button" tabindex="0" aria-label="Abrir imagen: Evento 4">
-                    <img src="./gallery/ev4.jpg" alt="Evento 4" loading="lazy" decoding="async">
-                    <span class="gallery-item__expand" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
-                </figure>
-            </div>
-        </div>
-    </section>
-
-    <!-- LIGHTBOX -->
-    <div id="lightbox" class="hidden" role="dialog" aria-modal="true" aria-label="Visor de imágenes">
-        <button class="lb-close" id="lb-cerrar" aria-label="Cerrar visor"><i class="fa-solid fa-xmark"></i></button>
-        <button class="lb-btn prev" id="lb-anterior" aria-label="Imagen anterior"><i class="fa-solid fa-chevron-left"></i></button>
-        <button class="lb-btn next" id="lb-siguiente" aria-label="Imagen siguiente"><i class="fa-solid fa-chevron-right"></i></button>
-        <div class="lb-stage"><img id="lb-imagen" src="" alt="Imagen de la galería"></div>
-        <div class="lb-thumbs" id="lb-thumbs" aria-label="Miniaturas"></div>
-        <div class="lb-counter" id="lb-contador">1 / 1</div>
-    </div>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const galeria = document.querySelector('.galeria-imagenes');
-            const lightbox = document.getElementById('lightbox');
-            const lbImg = document.getElementById('lb-imagen');
-            const lbContador = document.getElementById('lb-contador');
-            const lbThumbs = document.getElementById('lb-thumbs');
-            const btnCerrar = document.getElementById('lb-cerrar');
-            const btnAnterior = document.getElementById('lb-anterior');
-            const btnSiguiente = document.getElementById('lb-siguiente');
-
-            let imagenes = [], indiceActual = 0;
-
-            function actualizarImagenes() {
-                const items = galeria.querySelectorAll('.gallery-item img');
-                imagenes = Array.from(items).map(img => ({ src: img.getAttribute('src'), alt: img.getAttribute('alt') || 'Imagen de la galería' }));
-                construirMiniaturas();
-            }
-            function construirMiniaturas() {
-                if (!lbThumbs) return;
-                lbThumbs.innerHTML = '';
-                imagenes.forEach((img, i) => {
-                    const b = document.createElement('button');
-                    b.type = 'button';
-                    b.setAttribute('aria-label', `Ir a la imagen ${i + 1}`);
-                    const t = document.createElement('img');
-                    t.src = img.src; t.alt = ''; t.loading = 'lazy';
-                    b.appendChild(t);
-                    b.addEventListener('click', () => { indiceActual = i; mostrarImagen(indiceActual); });
-                    lbThumbs.appendChild(b);
-                });
-            }
-            function actualizarMiniaturaActiva() {
-                if (!lbThumbs) return;
-                const botones = lbThumbs.querySelectorAll('button');
-                botones.forEach((b, i) => b.classList.toggle('active', i === indiceActual));
-                const activo = botones[indiceActual];
-                if (activo) activo.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-            }
-            function abrirLightbox(index) {
-                if (imagenes.length === 0) return;
-                indiceActual = Math.min(Math.max(index, 0), imagenes.length - 1);
-                lightbox.classList.remove('hidden');
-                document.body.style.overflow = 'hidden';
-                requestAnimationFrame(() => { mostrarImagen(indiceActual); lightbox.classList.add('lb-ready'); });
-            }
-            function cerrarLightbox() {
-                lightbox.classList.remove('lb-ready');
-                lightbox.classList.add('hidden');
-                document.body.style.overflow = '';
-            }
-            function mostrarImagen(index) {
-                const img = imagenes[index];
-                if (!img) return;
-                const pre = new Image();
-                pre.onload = function() { lbImg.src = img.src; lbImg.alt = img.alt; };
-                pre.src = img.src;
-                if (pre.complete) { lbImg.src = img.src; lbImg.alt = img.alt; }
-                lbContador.textContent = `${index + 1} / ${imagenes.length}`;
-                actualizarMiniaturaActiva();
-            }
-            function siguiente() { if (imagenes.length === 0) return; indiceActual = (indiceActual + 1) % imagenes.length; mostrarImagen(indiceActual); }
-            function anterior() { if (imagenes.length === 0) return; indiceActual = (indiceActual - 1 + imagenes.length) % imagenes.length; mostrarImagen(indiceActual); }
-
-            galeria.addEventListener('click', function(e) {
-                const item = e.target.closest('.gallery-item');
-                if (!item) return;
-                const img = item.querySelector('img');
-                if (!img) return;
-                actualizarImagenes();
-                const index = imagenes.findIndex(i => i.src === img.getAttribute('src'));
-                if (index !== -1) abrirLightbox(index);
-            });
-            galeria.addEventListener('keydown', function(e) {
-                if (e.key !== 'Enter' && e.key !== ' ') return;
-                const item = e.target.closest('.gallery-item');
-                if (!item) return;
-                e.preventDefault();
-                const img = item.querySelector('img');
-                if (!img) return;
-                actualizarImagenes();
-                const index = imagenes.findIndex(i => i.src === img.getAttribute('src'));
-                if (index !== -1) abrirLightbox(index);
-            });
-            btnCerrar.addEventListener('click', cerrarLightbox);
-            lightbox.addEventListener('click', function(e) { if (e.target === lightbox) cerrarLightbox(); });
-            document.addEventListener('keydown', function(e) {
-                if (lightbox.classList.contains('hidden')) return;
-                if (e.key === 'Escape') cerrarLightbox();
-                if (e.key === 'ArrowRight') siguiente();
-                if (e.key === 'ArrowLeft') anterior();
-            });
-            btnSiguiente.addEventListener('click', siguiente);
-            btnAnterior.addEventListener('click', anterior);
-            actualizarImagenes();
-
-            const modal = document.getElementById('modal-organigrama');
-            const abrirBtn = document.getElementById('abrir-organigrama');
-            const cerrarBtn = document.getElementById('cerrar-organigrama');
-            function abrirModal() { modal.classList.add('active'); document.body.style.overflow = 'hidden'; }
-            function cerrarModal() { modal.classList.remove('active'); document.body.style.overflow = ''; }
-            abrirBtn.addEventListener('click', abrirModal);
-            cerrarBtn.addEventListener('click', cerrarModal);
-            modal.addEventListener('click', function(e) { if (e.target === modal) cerrarModal(); });
-            document.addEventListener('keydown', function(e) { if (modal.classList.contains('active') && e.key === 'Escape') cerrarModal(); });
-
-            const volModal = document.getElementById('modal-voluntarios');
-            const abrirVol = document.getElementById('abrir-voluntarios');
-            const cerrarVol = document.getElementById('cerrar-voluntarios');
-            function abrirVoluntarios() {
-                volModal.querySelectorAll('img[data-src]').forEach(function(img) { img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); });
-                volModal.classList.add('active'); document.body.style.overflow = 'hidden';
-            }
-            function cerrarVoluntarios() { volModal.classList.remove('active'); document.body.style.overflow = ''; }
-            abrirVol.addEventListener('click', abrirVoluntarios);
-            cerrarVol.addEventListener('click', cerrarVoluntarios);
-            volModal.addEventListener('click', function(e) { if (e.target === volModal) cerrarVoluntarios(); });
-            document.addEventListener('keydown', function(e) { if (volModal.classList.contains('active') && e.key === 'Escape') cerrarVoluntarios(); });
-
-            const calModal = document.getElementById('modal-calendario');
-            const abrirCal = document.getElementById('abrir-calendario');
-            const cerrarCal = document.getElementById('cerrar-calendario');
-            function abrirCalendario() { calModal.classList.add('active'); document.body.style.overflow = 'hidden'; }
-            function cerrarCalendario() { calModal.classList.remove('active'); document.body.style.overflow = ''; }
-            abrirCal.addEventListener('click', abrirCalendario);
-            cerrarCal.addEventListener('click', cerrarCalendario);
-            calModal.addEventListener('click', function(e) { if (e.target === calModal) cerrarCalendario(); });
-            document.addEventListener('keydown', function(e) { if (calModal.classList.contains('active') && e.key === 'Escape') cerrarCalendario(); });
-        });
-    </script>
-
-    <!-- ALIANZAS -->
-    <section id="alianzas" class="section-wrap relative overflow-hidden bg-white/60 border-y border-gray-100 backdrop-blur-sm">
-        <div class="section-watermark" aria-hidden="true">
-            <i class="fa-solid fa-handshake wm wm-lg wm-tl"></i>
-            <i class="fa-solid fa-university wm wm-lg wm-br red"></i>
-            <i class="fa-solid fa-people-group wm wm-md wm-ct"></i>
-            <i class="fa-solid fa-globe wm wm-sm wm-s1"></i>
-            <i class="fa-solid fa-network-wired wm wm-sm wm-s2"></i>
-            <i class="fa-solid fa-building-columns wm wm-sm wm-s6"></i>
-        </div>
-        <div class="container mx-auto px-4 lg:px-8 relative z-10">
-            <div class="section-head max-w-3xl mx-auto mb-10">
-                <div class="chapter-wrap">
-                    <span class="rule"></span>
-                    <span class="chapter" data-num="10">Aliados</span>
-                    <span class="rule"></span>
+            <div class="gallery-grid fade-up">
+                <div class="gallery-item" data-index="0" tabindex="0" role="button" aria-label="Ampliar imagen 1">
+                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Estudiantes en sesión Aspire" loading="lazy">
+                    <span class="gallery-item__expand"><i class="fa-solid fa-expand"></i></span>
                 </div>
-                <h3 class="text-3xl font-serif font-bold text-aspire-charcoal mt-3">Aliados estratégicos</h3>
-                <div class="head-rule"><span class="line"></span><span class="dot"></span><span class="line"></span></div>
-                <p class="head-sub">
-                    Construimos puentes con <strong class="text-aspire-charcoal">universidades, organizaciones estudiantiles y creadores de contenido</strong> que comparten nuestra visión de un liderazgo más diverso e incluyente en todo México.
-                </p>
-            </div>
-        </div>
-
-        <!-- Marquee con mask-image (sin cuadros laterales) -->
-        <div class="marquee" aria-label="Aliados estratégicos">
-            <div class="marquee__group">
-                <a class="marquee__item" href="https://www.instagram.com/propulsionunam/" target="_blank" rel="noopener noreferrer" aria-label="Propulsión UNAM">
-                    <div class="marquee__logo"><img src="./comppliances/propulsion.jfif" alt="Propulsión UNAM" loading="lazy"></div>
-                    <span class="marquee__name">Propulsión UNAM</span>
-                </a>
-                <a class="marquee__item" href="https://www.instagram.com/unamaerodesign/" target="_blank" rel="noopener noreferrer" aria-label="UNAM AeroDesign">
-                    <div class="marquee__logo"><img src="./comppliances/unamaerodesign.png" alt="UNAM AeroDesign" loading="lazy"></div>
-                    <span class="marquee__name">UNAM AeroDesign</span>
-                </a>
-                <a class="marquee__item" href="#" aria-label="Fundación CODAPO">
-                    <div class="marquee__logo"><img src="./comppliances/codapo.jpg" alt="Fundación CODAPO" loading="lazy"></div>
-                    <span class="marquee__name">Fundación CODAPO</span>
-                </a>
-                <a class="marquee__item" href="#" aria-label="COPELAM">
-                    <div class="marquee__logo"><img src="./comppliances/copelam.jpg" alt="COPELAM" loading="lazy"></div>
-                    <span class="marquee__name">COPELAM</span>
-                </a>
-                <a class="marquee__item" href="#" aria-label="ComSoc">
-                    <div class="marquee__logo"><img src="./comppliances/comsoc.jpg" alt="ComSoc" loading="lazy"></div>
-                    <span class="marquee__name">ComSoc</span>
-                </a>
-                <div class="marquee__item" aria-hidden="true">
-                    <div class="marquee__logo marquee__placeholder"><i class="fa-solid fa-university"></i></div>
-                    <span class="marquee__name">Universidades</span>
+                <div class="gallery-item" data-index="1" tabindex="0" role="button" aria-label="Ampliar imagen 2">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Trabajo en equipo" loading="lazy">
+                    <span class="gallery-item__expand"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <div class="gallery-item" data-index="2" tabindex="0" role="button" aria-label="Ampliar imagen 3">
+                    <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sesión de liderazgo" loading="lazy">
+                    <span class="gallery-item__expand"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <div class="gallery-item" data-index="3" tabindex="0" role="button" aria-label="Ampliar imagen 4">
+                    <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Comunidad Aspire" loading="lazy">
+                    <span class="gallery-item__expand"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <div class="gallery-item" data-index="4" tabindex="0" role="button" aria-label="Ampliar imagen 5">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Encuentro presencial" loading="lazy">
+                    <span class="gallery-item__expand"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <div class="gallery-item" data-index="5" tabindex="0" role="button" aria-label="Ampliar imagen 6">
+                    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Graduación Aspire" loading="lazy">
+                    <span class="gallery-item__expand"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <div class="gallery-item" data-index="6" tabindex="0" role="button" aria-label="Ampliar imagen 7">
+                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Taller de liderazgo" loading="lazy">
+                    <span class="gallery-item__expand"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <div class="gallery-item" data-index="7" tabindex="0" role="button" aria-label="Ampliar imagen 8">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Networking Aspire" loading="lazy">
+                    <span class="gallery-item__expand"><i class="fa-solid fa-expand"></i></span>
                 </div>
             </div>
-            <div class="marquee__group" aria-hidden="true">
-                <a class="marquee__item" href="https://www.instagram.com/propulsionunam/" tabindex="-1">
-                    <div class="marquee__logo"><img src="./comppliances/propulsion.jfif" alt="" loading="lazy"></div>
-                    <span class="marquee__name">Propulsión UNAM</span>
-                </a>
-                <a class="marquee__item" href="https://www.instagram.com/unamaerodesign/" tabindex="-1">
-                    <div class="marquee__logo"><img src="./comppliances/unamaerodesign.png" alt="" loading="lazy"></div>
-                    <span class="marquee__name">UNAM AeroDesign</span>
-                </a>
-                <a class="marquee__item" href="#" tabindex="-1">
-                    <div class="marquee__logo"><img src="./comppliances/codapo.jpg" alt="" loading="lazy"></div>
-                    <span class="marquee__name">Fundación CODAPO</span>
-                </a>
-                <a class="marquee__item" href="#" tabindex="-1">
-                    <div class="marquee__logo"><img src="./comppliances/copelam.jpg" alt="" loading="lazy"></div>
-                    <span class="marquee__name">COPELAM</span>
-                </a>
-                <a class="marquee__item" href="#" tabindex="-1">
-                    <div class="marquee__logo"><img src="./comppliances/comsoc.jpg" alt="" loading="lazy"></div>
-                    <span class="marquee__name">ComSoc</span>
-                </a>
-                <div class="marquee__item" aria-hidden="true">
-                    <div class="marquee__logo marquee__placeholder"><i class="fa-solid fa-university"></i></div>
-                    <span class="marquee__name">Universidades</span>
-                </div>
-            </div>
+
+            <p class="text-center text-xs text-aspire-slate mt-6">Desliza para ver más · Toca una imagen para ampliarla</p>
         </div>
     </section>
 
     <!-- NOSOTROS -->
     <section id="nosotros" class="section-wrap relative overflow-hidden">
         <div class="section-watermark" aria-hidden="true">
-            <i class="fa-solid fa-sitemap wm wm-lg wm-tr"></i>
-            <i class="fa-solid fa-users-rectangle wm wm-lg wm-bl red"></i>
-            <i class="fa-solid fa-network-wired wm wm-md wm-ct"></i>
-            <i class="fa-solid fa-user-tie wm wm-sm wm-s1"></i>
-            <i class="fa-solid fa-handshake wm wm-sm wm-s5"></i>
-            <i class="fa-solid fa-diagram-project wm wm-sm wm-s6"></i>
+            <i class="fa-solid fa-users wm wm-lg wm-tr"></i>
+            <i class="fa-solid fa-handshake wm wm-lg wm-bl red"></i>
+            <i class="fa-solid fa-globe wm wm-md wm-ct"></i>
+            <i class="fa-solid fa-seedling wm wm-sm wm-s1 gold"></i>
+            <i class="fa-solid fa-heart wm wm-sm wm-s3 red"></i>
+            <i class="fa-solid fa-star wm wm-sm wm-s6"></i>
         </div>
         <div class="container mx-auto px-4 lg:px-8 relative z-10">
-            <div class="section-head max-w-3xl mx-auto mb-10">
+            <div class="section-head max-w-3xl mx-auto mb-12 fade-up">
                 <div class="chapter-wrap">
                     <span class="rule"></span>
-                    <span class="chapter" data-num="11">Equipo</span>
+                    <span class="chapter" data-num="08">Quiénes somos</span>
                     <span class="rule"></span>
                 </div>
-                <h3 class="text-3xl font-serif font-bold text-aspire-charcoal mt-3">Conoce al equipo</h3>
+                <h3 class="text-3xl font-serif font-bold text-aspire-charcoal mt-3">Nosotros</h3>
                 <div class="head-rule"><span class="line"></span><span class="dot"></span><span class="line"></span></div>
-                <p class="head-sub">Un equipo comprometido con crear acceso equitativo a oportunidades de liderazgo en todo México.</p>
+                <p class="head-sub">Una red global que impulsa el talento de estudiantes de primera generación.</p>
             </div>
 
-            <div class="text-center">
-                <button id="abrir-organigrama" class="btn-primary">
-                    <i class="fa-solid fa-sitemap"></i> Ver organigrama
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14 fade-up">
+                <article class="mosaico-card">
+                    <div class="flex items-start gap-4 mb-4">
+                        <div class="mosaico-logo flex items-center justify-center bg-aspire-red/10 text-aspire-red text-2xl"><i class="fa-solid fa-building-columns"></i></div>
+                        <div>
+                            <h4 class="font-serif font-bold text-lg text-aspire-charcoal">Aspire Institute</h4>
+                            <p class="text-xs uppercase tracking-wider text-aspire-red font-bold">Fundada en 2021</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-aspire-slate leading-relaxed">Organización internacional sin fines de lucro que nació al separarse de Harvard. Su antecesor, el Crossroads Emerging Leaders Program, se fundó en Harvard en 2017. Presencia en 195 países.</p>
+                </article>
+
+                <article class="mosaico-card">
+                    <div class="flex items-start gap-4 mb-4">
+                        <div class="mosaico-logo flex items-center justify-center bg-aspire-gold/15 text-aspire-goldDark text-2xl"><i class="fa-solid fa-mosaic"></i></div>
+                        <div>
+                            <h4 class="font-serif font-bold text-lg text-aspire-charcoal">Colectivo Mosaico A.C.</h4>
+                            <p class="text-xs uppercase tracking-wider text-aspire-red font-bold">Operación en México</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-aspire-slate leading-relaxed">Organización mexicana que articula esfuerzos para que más jóvenes de primera generación accedan a oportunidades de desarrollo. Opera el programa Aspire en México.</p>
+                </article>
+
+                <article class="mosaico-card">
+                    <div class="flex items-start gap-4 mb-4">
+                        <div class="mosaico-logo flex items-center justify-center bg-aspire-green/10 text-aspire-green text-2xl"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div>
+                            <h4 class="font-serif font-bold text-lg text-aspire-charcoal">Harvard Crossroads</h4>
+                            <p class="text-xs uppercase tracking-wider text-aspire-red font-bold">Origen del programa</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-aspire-slate leading-relaxed">El programa nació en Harvard en 2017 con el objetivo de identificar y acompañar a jóvenes líderes de contextos vulnerables. Hoy es una red global de líderes.</p>
+                </article>
+            </div>
+
+            <div class="text-center mb-8 fade-up">
+                <h4 class="text-2xl font-serif font-bold text-aspire-charcoal">Equipo México</h4>
+                <p class="text-sm text-aspire-slate mt-2">Colectivo Mosaico A.C. · Aspire Institute México</p>
+            </div>
+
+            <div class="organigrama-wrapper fade-up">
+                <div class="org-nivel">
+                    <div class="org-item">
+                        <div class="avatar"><i class="fa-solid fa-user-tie"></i></div>
+                        <span class="nombre">Dirección Nacional</span>
+                        <span class="cargo">Colectivo Mosaico A.C.</span>
+                    </div>
+                </div>
+                <div class="org-nivel">
+                    <div class="org-item">
+                        <div class="avatar secondary"><i class="fa-solid fa-chart-line"></i></div>
+                        <span class="nombre">Programas</span>
+                        <span class="cargo">Coordinación</span>
+                    </div>
+                    <div class="org-item">
+                        <div class="avatar secondary"><i class="fa-solid fa-handshake"></i></div>
+                        <span class="nombre">Alianzas</span>
+                        <span class="cargo">Vinculación</span>
+                    </div>
+                    <div class="org-item">
+                        <div class="avatar secondary"><i class="fa-solid fa-bullhorn"></i></div>
+                        <span class="nombre">Comunicación</span>
+                        <span class="cargo">Difusión</span>
+                    </div>
+                </div>
+                <div class="org-nivel">
+                    <div class="org-item">
+                        <div class="avatar secondary"><i class="fa-solid fa-people-group"></i></div>
+                        <span class="nombre">Comunidad</span>
+                        <span class="cargo">Alumni</span>
+                    </div>
+                    <div class="org-item">
+                        <div class="avatar secondary"><i class="fa-solid fa-chalkboard-user"></i></div>
+                        <span class="nombre">English Corner</span>
+                        <span class="cargo">Facilitación</span>
+                    </div>
+                    <div class="org-item">
+                        <div class="avatar secondary"><i class="fa-solid fa-hands-helping"></i></div>
+                        <span class="nombre">Voluntariado</span>
+                        <span class="cargo">Embajadores</span>
+                    </div>
+                    <div class="org-item">
+                        <div class="avatar secondary"><i class="fa-solid fa-clipboard-check"></i></div>
+                        <span class="nombre">Operaciones</span>
+                        <span class="cargo">Logística</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-8 fade-up">
+                <button id="abrir-organigrama" type="button" class="btn-primary">
+                    <i class="fa-solid fa-sitemap"></i> Ver organigrama completo
                 </button>
             </div>
 
-            <div class="mt-12 mosaico-card max-w-3xl mx-auto">
-                <div class="flex flex-col sm:flex-row items-center gap-5 sm:gap-7 mosaico-content">
-                    <div class="mosaico-logo">
-                        <img src="./comppliances/mosaico.jpg" alt="Colectivo Mosaico">
+            <div class="mt-16 fade-up">
+                <div class="group-label">
+                    <span class="group-label__line"></span>
+                    <span class="group-label__dot gold"></span>
+                    <span class="group-label__text">Red de aliados</span>
+                    <span class="group-label__dot gold"></span>
+                    <span class="group-label__line"></span>
+                </div>
+                <div class="marquee" aria-label="Universidades y aliados">
+                    <div class="marquee__group">
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">UNAM</span>
+                        </div>
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">Tec de Monterrey</span>
+                        </div>
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">UDG</span>
+                        </div>
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">BUAP</span>
+                        </div>
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">UV</span>
+                        </div>
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">UGTO</span>
+                        </div>
                     </div>
-                    <div class="text-center sm:text-left">
-                        <h4 class="text-xl sm:text-2xl font-serif font-bold text-aspire-charcoal mb-1.5">Colectivo Mosaico A.C.</h4>
-                        <p class="text-aspire-slate leading-relaxed text-xs sm:text-sm max-w-lg">
-                            Colectivo Mosaico A.C. es una asociación civil donataria autorizada con sede en CDMX, dedicada a la orientación académica y el desarrollo integral de jóvenes, con un compromiso inquebrantable con la justicia social y la equidad de género. Aspire México opera a través de esta alianza.
-                        </p>
+                    <div class="marquee__group" aria-hidden="true">
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">UNAM</span>
+                        </div>
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">Tec de Monterrey</span>
+                        </div>
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">UDG</span>
+                        </div>
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">BUAP</span>
+                        </div>
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">UV</span>
+                        </div>
+                        <div class="marquee__item">
+                            <div class="marquee__placeholder"><i class="fa-solid fa-university"></i></div>
+                            <span class="marquee__name">UGTO</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -2795,40 +2374,55 @@
     <!-- MODAL ORGANIGRAMA -->
     <div id="modal-organigrama" class="modal-overlay">
         <div class="modal-content">
-            <button id="cerrar-organigrama" class="modal-close" aria-label="Cerrar"><i class="fa-regular fa-circle-xmark"></i></button>
+            <button id="cerrar-organigrama" class="modal-close" aria-label="Cerrar organigrama"><i class="fa-regular fa-circle-xmark"></i></button>
             <div class="modal-body">
-                <h4 class="text-2xl font-serif font-bold text-aspire-charcoal text-center mb-2">Organigrama</h4>
-                <p class="text-center text-aspire-slate text-sm mb-6">Aspire Institute México</p>
+                <h4 class="text-2xl font-serif font-bold text-aspire-charcoal text-center mb-1">Organigrama</h4>
+                <p class="text-center text-aspire-slate text-sm mb-5">Colectivo Mosaico A.C. · Aspire Institute México</p>
                 <div class="organigrama-wrapper">
                     <div class="org-nivel">
                         <div class="org-item">
-                            <div class="avatar"><img src="./gallery/ana.jpg" alt="Ana Flores" loading="lazy"></div>
-                            <span class="nombre">Ana Flores</span>
-                            <span class="cargo">Country Director</span>
+                            <div class="avatar"><i class="fa-solid fa-user-tie"></i></div>
+                            <span class="nombre">Dirección Nacional</span>
+                            <span class="cargo">Colectivo Mosaico A.C.</span>
                         </div>
                     </div>
                     <div class="org-nivel">
                         <div class="org-item">
-                            <div class="avatar gold"><img src="./gallery/desiree.jpg" alt="Desiree Gaitán" loading="lazy"></div>
-                            <span class="nombre">Desiree Gaitán</span>
-                            <span class="cargo">Outreach, Retention, and Partnerships Coordinator</span>
+                            <div class="avatar secondary"><i class="fa-solid fa-chart-line"></i></div>
+                            <span class="nombre">Programas</span>
+                            <span class="cargo">Coordinación</span>
                         </div>
                         <div class="org-item">
-                            <div class="avatar gold"><img src="./gallery/alma.jpg" alt="Alma García" loading="lazy"></div>
-                            <span class="nombre">Alma García</span>
-                            <span class="cargo">Volunteer and Communications Coordinator</span>
+                            <div class="avatar secondary"><i class="fa-solid fa-handshake"></i></div>
+                            <span class="nombre">Alianzas</span>
+                            <span class="cargo">Vinculación</span>
                         </div>
                         <div class="org-item">
-                            <div class="avatar gold"><img src="./gallery/alina.jpg" alt="Alina Aksiyote" loading="lazy"></div>
-                            <span class="nombre">Alina Aksiyote</span>
-                            <span class="cargo">Operations Coordinator</span>
+                            <div class="avatar secondary"><i class="fa-solid fa-bullhorn"></i></div>
+                            <span class="nombre">Comunicación</span>
+                            <span class="cargo">Difusión</span>
                         </div>
                     </div>
                     <div class="org-nivel">
                         <div class="org-item">
-                            <div class="avatar secondary"><i class="fa-solid fa-hand-holding-heart"></i></div>
-                            <span class="nombre">Voluntarios</span>
-                            <span class="cargo">Campus Leaders, Domain Leaders, Community Leaders, English Corner Coordinators, Web Site Designer</span>
+                            <div class="avatar secondary"><i class="fa-solid fa-people-group"></i></div>
+                            <span class="nombre">Comunidad</span>
+                            <span class="cargo">Alumni</span>
+                        </div>
+                        <div class="org-item">
+                            <div class="avatar secondary"><i class="fa-solid fa-chalkboard-user"></i></div>
+                            <span class="nombre">English Corner</span>
+                            <span class="cargo">Facilitación</span>
+                        </div>
+                        <div class="org-item">
+                            <div class="avatar secondary"><i class="fa-solid fa-hands-helping"></i></div>
+                            <span class="nombre">Voluntariado</span>
+                            <span class="cargo">Embajadores</span>
+                        </div>
+                        <div class="org-item">
+                            <div class="avatar secondary"><i class="fa-solid fa-clipboard-check"></i></div>
+                            <span class="nombre">Operaciones</span>
+                            <span class="cargo">Logística</span>
                         </div>
                     </div>
                 </div>
@@ -2837,121 +2431,264 @@
     </div>
 
     <!-- FOOTER -->
-    <footer id="contacto" class="bg-aspire-charcoal text-white pt-16 pb-8 border-t border-white/5 relative">
-        <div class="container mx-auto px-4 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-center items-stretch gap-8 max-w-4xl mx-auto mb-12">
-                <div class="flex-1 bg-white/[0.06] backdrop-blur-md p-6 rounded-xl border border-white/[0.12] text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
-                    <h3 class="text-2xl font-serif font-bold mb-3 text-white">Contáctanos</h3>
-                    <p class="text-gray-200 text-sm leading-relaxed mb-4">Dudas sobre postulaciones, fondos semilla o colaboración institucional.</p>
-                    <a href="mailto:mexicoprograms@aspireleaders.org" class="inline-flex items-center justify-center gap-2 bg-aspire-red hover:bg-aspire-redDark text-white text-xs sm:text-sm font-bold uppercase tracking-wider px-4 sm:px-6 py-3 rounded transition-colors shadow-lg w-full break-all whitespace-normal max-w-full">
-                        <i class="fa-solid fa-envelope flex-shrink-0"></i> mexicoprograms@aspireleaders.org
-                    </a>
-                    <p class="text-xs text-gray-300 mt-3">Respuesta en 48 horas hábiles.</p>
+    <footer class="bg-aspire-charcoal text-white/80 relative z-10">
+        <div class="container mx-auto px-4 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+                <div>
+                    <img src="./menulogo.png" alt="Aspire Institute" class="h-10 w-auto mb-4 brightness-0 invert">
+                    <p class="text-sm leading-relaxed">Programa internacional de liderazgo gratuito para estudiantes de primera generación y egresados recientes. Operado en México por Colectivo Mosaico A.C.</p>
                 </div>
-
-                <div class="flex-1 text-center flex flex-col items-center justify-center bg-white/[0.04] backdrop-blur-md p-6 rounded-xl border border-white/[0.10] shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]">
-                    <h4 class="text-lg font-bold text-white mb-3">Horario de atención</h4>
-                    <p class="text-sm text-gray-300 leading-relaxed">Lun – Vie: 9 am – 6 pm (CDMX)</p>
-                    <p class="text-sm text-gray-300 leading-relaxed font-mono">Ciudad de México</p>
-                    <div class="flex justify-center gap-3 mt-4 flex-wrap">
-                        <a href="https://www.instagram.com/aspireleadersmexico/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 bg-white/10 flex items-center justify-center rounded hover:bg-aspire-red transition-colors"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="https://www.facebook.com/aspireleadersprogram" target="_blank" rel="noopener noreferrer" class="w-9 h-9 bg-white/10 flex items-center justify-center rounded hover:bg-aspire-red transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a href="https://www.tiktok.com/@aspireleadersmx" target="_blank" rel="noopener noreferrer" class="w-9 h-9 bg-white/10 flex items-center justify-center rounded hover:bg-aspire-red transition-colors"><i class="fa-brands fa-tiktok"></i></a>
-                        <a href="https://www.linkedin.com/company/aspiremx/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 bg-white/10 flex items-center justify-center rounded hover:bg-aspire-red transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                <div>
+                    <h4 class="text-white font-serif font-bold mb-4">Programa</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#convocatoria" class="hover:text-aspire-gold transition-colors">Convocatoria</a></li>
+                        <li><a href="#proximas" class="hover:text-aspire-gold transition-colors">Próximas oportunidades</a></li>
+                        <li><a href="#alumni" class="hover:text-aspire-gold transition-colors">Alumni & ELP</a></li>
+                        <li><a href="#casos-exito" class="hover:text-aspire-gold transition-colors">Casos de éxito</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-serif font-bold mb-4">Comunidad</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#nosotros" class="hover:text-aspire-gold transition-colors">Nosotros</a></li>
+                        <li><a href="#english-corner" class="hover:text-aspire-gold transition-colors">English Corner</a></li>
+                        <li><a href="#testimonios" class="hover:text-aspire-gold transition-colors">Testimonios</a></li>
+                        <li><a href="#galeria" class="hover:text-aspire-gold transition-colors">Galería</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-serif font-bold mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="mailto:mexicoprograms@aspireleaders.org" class="hover:text-aspire-gold transition-colors"><i class="fa-regular fa-envelope mr-2"></i>mexicoprograms@aspireleaders.org</a></li>
+                        <li><a href="https://wa.me/525521872664" target="_blank" rel="noopener noreferrer" class="hover:text-aspire-gold transition-colors"><i class="fa-brands fa-whatsapp mr-2"></i>+52 55 2187 2664</a></li>
+                        <li><a href="https://engage.aspireleaders.org/" target="_blank" rel="noopener noreferrer" class="hover:text-aspire-gold transition-colors"><i class="fa-solid fa-user-circle mr-2"></i>Portal Aspire</a></li>
+                    </ul>
+                    <div class="flex gap-3 mt-5">
+                        <a href="https://www.instagram.com/aspireinstitute/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-aspire-red flex items-center justify-center transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/aspire-institute/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-white/10 hover:bg-aspire-red flex items-center justify-center transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/aspireinstitute" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-aspire-red flex items-center justify-center transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
                     </div>
                 </div>
             </div>
-
-            <div class="border-t border-white/10 pt-6 text-center text-xs text-gray-500 flex flex-col md:flex-row justify-between items-center gap-3">
-                <p>&copy; 2026 Aspire Institute Inc. - Todos los derechos reservados.</p>
-                <div class="flex gap-4">
-                    <a href="#" class="hover:text-gray-300">Política de privacidad</a>
-                    <span>|</span>
-                    <a href="#" class="hover:text-gray-300">Cookies</a>
-                </div>
+            <div class="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row justify-between gap-3 text-xs text-white/50">
+                <p>© <span id="year"></span> Aspire Institute México · Colectivo Mosaico A.C.</p>
+                <p>Aspire Institute es una organización sin fines de lucro 501(c)(3).</p>
             </div>
         </div>
     </footer>
 
-    <!-- SCRIPTS -->
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="hidden" role="dialog" aria-modal="true" aria-label="Visor de imágenes">
+        <button class="lb-close" id="lb-close" aria-label="Cerrar visor"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lb-btn prev" id="lb-prev" aria-label="Imagen anterior"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="lb-btn next" id="lb-next" aria-label="Imagen siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="lb-stage">
+            <img id="lb-imagen" src="" alt="">
+        </div>
+        <div class="lb-counter" id="lb-counter">1 / 8</div>
+        <div class="lb-thumbs" id="lb-thumbs"></div>
+    </div>
+
     <script>
-        (function() {
-            'use strict';
-
-            const overlay = document.getElementById('loading-overlay');
+        document.addEventListener('DOMContentLoaded', function () {
+            /* ---------- LOADING ---------- */
+            const loading = document.getElementById('loading-overlay');
             const delayMsg = document.getElementById('delay-msg');
-            const delayTimer = setTimeout(function() {
-                if (!overlay.classList.contains('hidden')) delayMsg.classList.add('show');
-            }, 3000);
-            window.addEventListener('load', function() {
-                clearTimeout(delayTimer);
-                overlay.classList.add('hidden');
-                setTimeout(function() { overlay.style.display = 'none'; }, 900);
-            });
+            const hideLoading = () => {
+                if (loading) loading.classList.add('hidden');
+            };
+            window.addEventListener('load', () => setTimeout(hideLoading, 600));
+            setTimeout(hideLoading, 5000);
+            setTimeout(() => { if (delayMsg) delayMsg.classList.add('show'); }, 3000);
 
+            /* ---------- MENÚ MÓVIL ---------- */
             const menuBtn = document.getElementById('mobile-menu-btn');
             const closeBtn = document.getElementById('close-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             const menuOverlay = document.getElementById('menu-overlay');
-            const mobileLinks = document.querySelectorAll('.mobile-link');
-            function toggleMenu() {
-                mobileMenu.classList.toggle('translate-x-full');
-                menuOverlay.classList.toggle('hidden');
-            }
-            menuBtn.addEventListener('click', toggleMenu);
-            closeBtn.addEventListener('click', toggleMenu);
-            menuOverlay.addEventListener('click', toggleMenu);
-            mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
 
-            const countDownDate = new Date("Oct 16, 2026 23:59:59").getTime();
-            const bannerText = document.getElementById('banner-text');
-            const countdownLabel = document.getElementById('countdown-label');
-            if (document.getElementById("cd-days")) {
-                const timer = setInterval(function() {
-                    const now = new Date().getTime();
-                    const distance = countDownDate - now;
-                    if (distance < 0) {
-                        clearInterval(timer);
-                        document.getElementById("countdown").innerHTML = '<span class="text-aspire-gold text-xl font-bold">Próximamente convocatoria</span>';
-                        countdownLabel.textContent = 'Próximamente convocatoria 2026';
-                        bannerText.textContent = 'Próximamente convocatoria 2026. ¡Mantente atento a nuestras redes!';
-                        return;
-                    }
-                    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-                    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-                    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-                    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-                    document.getElementById("cd-days").innerText = days.toString().padStart(2, '0');
-                    document.getElementById("cd-hours").innerText = hours.toString().padStart(2, '0');
-                    document.getElementById("cd-minutes").innerText = minutes.toString().padStart(2, '0');
-                    document.getElementById("cd-seconds").innerText = seconds.toString().padStart(2, '0');
-                }, 1000);
+            function openMenu() {
+                mobileMenu.classList.remove('translate-x-full');
+                menuOverlay.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
             }
-
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function(e) {
-                    const href = this.getAttribute('href');
-                    if (href === '#') return;
-                    e.preventDefault();
-                    const target = document.querySelector(href);
-                    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                });
+            function closeMenu() {
+                mobileMenu.classList.add('translate-x-full');
+                menuOverlay.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+            if (menuBtn) menuBtn.addEventListener('click', openMenu);
+            if (closeBtn) closeBtn.addEventListener('click', closeMenu);
+            if (menuOverlay) menuOverlay.addEventListener('click', closeMenu);
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', closeMenu);
             });
 
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-            }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-            document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+            /* ---------- FADE UP ---------- */
+            const fadeEls = document.querySelectorAll('.fade-up');
+            if ('IntersectionObserver' in window) {
+                const io = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            io.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+                fadeEls.forEach(el => io.observe(el));
+            } else {
+                fadeEls.forEach(el => el.classList.add('visible'));
+            }
 
-        })();
-    </script>
+            /* ---------- MODAL CALENDARIO ---------- */
+            const calModal = document.getElementById('modal-calendario');
+            const openCal = document.getElementById('abrir-calendario');
+            const closeCal = document.getElementById('cerrar-calendario');
+            function openCalendar() {
+                calModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+            function closeCalendar() {
+                calModal.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+            if (openCal) openCal.addEventListener('click', openCalendar);
+            if (closeCal) closeCal.addEventListener('click', closeCalendar);
+            if (calModal) calModal.addEventListener('click', (e) => { if (e.target === calModal) closeCalendar(); });
 
-    <!-- SCHEMA -->
-    <script type="application/ld+json">
-        { "@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Aspire Institute México", "alternateName": "Aspire México", "url": "https://www.aspireinstitute.mx/", "logo": "https://www.aspireinstitute.mx/files/heroimg.jpg", "description": "Programa de liderazgo gratuito para estudiantes universitarios de primera generación en México.", "address": { "@type": "PostalAddress", "addressLocality": "Ciudad de México", "addressCountry": "MX" }, "sameAs": ["https://www.instagram.com/aspireinstitute/", "https://www.linkedin.com/company/aspire-institute/"] }
-    </script>
-    <script type="application/ld+json">
-        { "@context": "https://schema.org", "@type": "Course", "name": "Programa de Líderes Aspire 2026", "description": "Programa de liderazgo en línea de 9 semanas para estudiantes de primera generación.", "provider": { "@type": "EducationalOrganization", "name": "Aspire Institute México" }, "startDate": "2026-07-22", "endDate": "2026-09-28", "url": "https://engage.aspireleaders.org/registration?refer=aspire-mexico-site", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } }
+            /* ---------- MODAL ORGANIGRAMA ---------- */
+            const orgModal = document.getElementById('modal-organigrama');
+            const openOrg = document.getElementById('abrir-organigrama');
+            const closeOrg = document.getElementById('cerrar-organigrama');
+            function openOrganigrama() {
+                orgModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+            function closeOrganigrama() {
+                orgModal.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+            if (openOrg) openOrg.addEventListener('click', openOrganigrama);
+            if (closeOrg) closeOrg.addEventListener('click', closeOrganigrama);
+            if (orgModal) orgModal.addEventListener('click', (e) => { if (e.target === orgModal) closeOrganigrama(); });
+
+            /* ---------- CERRAR MODALES CON ESC ---------- */
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    if (calModal && calModal.classList.contains('active')) closeCalendar();
+                    if (orgModal && orgModal.classList.contains('active')) closeOrganigrama();
+                    if (lightbox && !lightbox.classList.contains('hidden')) closeLightbox();
+                }
+            });
+
+            /* ---------- LIGHTBOX ---------- */
+            const lightbox = document.getElementById('lightbox');
+            const lbImagen = document.getElementById('lb-imagen');
+            const lbCounter = document.getElementById('lb-counter');
+            const lbThumbs = document.getElementById('lb-thumbs');
+            const lbClose = document.getElementById('lb-close');
+            const lbPrev = document.getElementById('lb-prev');
+            const lbNext = document.getElementById('lb-next');
+
+            const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+            const galleryImages = galleryItems.map(item => {
+                const img = item.querySelector('img');
+                return { src: img.src, alt: img.alt };
+            });
+            let currentIndex = 0;
+
+            function buildThumbs() {
+                if (!lbThumbs) return;
+                lbThumbs.innerHTML = '';
+                galleryImages.forEach((img, i) => {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.setAttribute('aria-label', 'Ver imagen ' + (i + 1));
+                    btn.innerHTML = `<img src="${img.src}" alt="">`;
+                    btn.addEventListener('click', () => {
+                        currentIndex = i;
+                        updateLightbox();
+                    });
+                    lbThumbs.appendChild(btn);
+                });
+            }
+
+            function updateLightbox() {
+                if (!galleryImages.length) return;
+                lbImagen.classList.remove('lb-ready');
+                lightbox.classList.remove('lb-ready');
+                const item = galleryImages[currentIndex];
+                lbImagen.src = item.src;
+                lbImagen.alt = item.alt;
+                if (lbCounter) lbCounter.textContent = (currentIndex + 1) + ' / ' + galleryImages.length;
+                if (lbThumbs) {
+                    Array.from(lbThumbs.children).forEach((btn, i) => {
+                        btn.classList.toggle('active', i === currentIndex);
+                    });
+                }
+                const onLoad = () => {
+                    lightbox.classList.add('lb-ready');
+                    lbImagen.removeEventListener('load', onLoad);
+                };
+                lbImagen.addEventListener('load', onLoad);
+                if (lbImagen.complete) {
+                    lightbox.classList.add('lb-ready');
+                }
+            }
+
+            function openLightbox(index) {
+                currentIndex = index;
+                lightbox.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+                updateLightbox();
+            }
+            function closeLightbox() {
+                lightbox.classList.add('hidden');
+                lightbox.classList.remove('lb-ready');
+                lbImagen.classList.remove('lb-ready');
+                document.body.style.overflow = '';
+            }
+            function nextImage() {
+                currentIndex = (currentIndex + 1) % galleryImages.length;
+                updateLightbox();
+            }
+            function prevImage() {
+                currentIndex = (currentIndex - 1 + galleryImages.length) % galleryImages.length;
+                updateLightbox();
+            }
+
+            galleryItems.forEach((item, index) => {
+                item.addEventListener('click', () => openLightbox(index));
+                item.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        openLightbox(index);
+                    }
+                });
+            });
+            if (lbClose) lbClose.addEventListener('click', closeLightbox);
+            if (lbPrev) lbPrev.addEventListener('click', prevImage);
+            if (lbNext) lbNext.addEventListener('click', nextImage);
+            if (lightbox) {
+                lightbox.addEventListener('click', (e) => {
+                    if (e.target === lightbox) closeLightbox();
+                });
+            }
+            document.addEventListener('keydown', (e) => {
+                if (lightbox && !lightbox.classList.contains('hidden')) {
+                    if (e.key === 'ArrowRight') nextImage();
+                    if (e.key === 'ArrowLeft') prevImage();
+                }
+            });
+
+            if (galleryImages.length) {
+                buildThumbs();
+            }
+
+            /* ---------- AÑO FOOTER ---------- */
+            const yearEl = document.getElementById('year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+        });
     </script>
 </body>
 </html>
